@@ -1,0 +1,408 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T19:43:00+09:00",
+ "lead": "미국발 AI·반도체 충격으로 코스피가 고점 대비 50% 가까이 빠지자 금융권이 증시 방어에 나섰고, 고가 아파트값도 크게 떨어지고 있어요. 밖에선 김정은·시진핑 회담 가능성과 스페인 조기 총선이 큰 흐름이에요.",
+ "top3": [
+  {
+   "id": "a29",
+   "rank": 1,
+   "category": "economy",
+   "title": "5대 금융, 증시안정펀드 약정액 2배 증액 검토",
+   "summary": [
+    "미국발 AI·반도체 충격으로 코스피가 한때 6월 고점 대비 50% 가까이 떨어졌다.",
+    "5대 금융그룹은 증권시장안정펀드 출자 약정액을 그룹별 최대 2조 원으로 늘리는 방안을 검토 중이다.",
+    "실현되면 펀드 규모는 코로나 때의 10조 원대에서 20조 원대로 커진다.",
+    "다만 시장 규모에 비해 작고 과거 효과도 불분명하다는 시각이 있다."
+   ],
+   "context": "",
+   "reason": "코스피가 반토막 가까이 빠져 내 주식·연금 계좌에 직접 영향을 줘요",
+   "source": "동아일보",
+   "relatedSources": [],
+   "link": "https://www.donga.com/news/Economy/article/all/20261129/135110176/1",
+   "image": null
+  },
+  {
+   "id": "a115",
+   "rank": 2,
+   "category": "politics",
+   "title": "김정은·시진핑 12월 초 중국서 회담 가능성",
+   "summary": [
+    "일본 교도통신은 김정은 국무위원장과 시진핑 중국 국가주석이 12월 초 중국에서 정상회담을 여는 방안이 검토되고 있다고 전했다.",
+    "중국 단둥에서는 북중 철교에 가림막이 설치되고 호텔이 12월 4일까지 예약을 받지 않는 등 방중 준비로 보이는 정황이 포착됐다.",
+    "이재명 대통령은 가능성은 있지만 확정된 것은 아니라는 입장이다."
+   ],
+   "context": "",
+   "reason": "북중 정상회담은 한반도 안보와 대북 외교 판도를 바꿀 수 있어요",
+   "source": "동아일보",
+   "relatedSources": [
+    "경향신문"
+   ],
+   "link": "https://www.donga.com/news/Inter/article/all/20261129/135108762/2",
+   "image": null
+  },
+  {
+   "id": "a27",
+   "rank": 3,
+   "category": "economy",
+   "title": "시총 상위 50위 아파트값 3년 10개월 만에 최대 하락",
+   "summary": [
+    "KB부동산 11월 주택가격동향에서 시가총액 상위 50위 아파트의 하락폭이 3년 10개월 만에 가장 컸다.",
+    "대출 규제 강화와 세제개편안의 영향으로 고가 아파트가 약세를 보였다.",
+    "경기 남부와 서울 강북권은 올라 수도권 아파트 평균 매매가는 사상 처음 9억 원을 넘었다."
+   ],
+   "context": "",
+   "reason": "고가 아파트는 내리고 수도권 평균은 올라 내 집 마련 계산이 달라져요",
+   "source": "동아일보",
+   "relatedSources": [],
+   "link": "https://www.donga.com/news/Economy/article/all/20261129/135110250/1",
+   "image": null
+  }
+ ],
+ "categories": {
+  "economy": [
+   {
+    "id": "a32",
+    "category": "economy",
+    "title": "이재명 대통령 “집값 폭락 땐 공공매입임대 검토”",
+    "summary": [
+     "이재명 대통령은 청와대 출입기자단 산행에서 부동산이 고평가돼 있다는 생각은 변함없다고 말했다.",
+     "핵심 지역 집값이 놀라울 정도로 떨어지고 있다고도 했다.",
+     "가격이 지나치게 하락하면 공공이 주택을 사들여 임대로 공급하는 방안을 검토하게 했다고 밝혔다."
+    ],
+    "context": "",
+    "reason": "집값 급락 시 정부가 직접 주택을 사들일 수 있다는 신호예요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Politics/article/all/20261129/135110349/2",
+    "image": null
+   },
+   {
+    "id": "a26",
+    "category": "economy",
+    "title": "반도체 호황 부가가치 576조 원, 가계 몫은 7%",
+    "summary": [
+     "한국은행은 올해 반도체 초호황으로 국내 기업의 초과 부가가치가 576조 원에 이를 것으로 추산했다.",
+     "이 중 기업이 57%를 가져가고, 가계로 돌아가는 몫은 약 41조 원(7%)에 그친다.",
+     "호황의 혜택이 소비와 투자로 이어져 경제 전반에 퍼져야 한다는 지적이 나온다."
+    ],
+    "context": "",
+    "reason": "반도체 호황이 왜 내 지갑엔 잘 안 닿는지 숫자로 보여줘요",
+    "source": "동아일보",
+    "relatedSources": [
+     "경향신문"
+    ],
+    "link": "https://www.donga.com/news/Economy/article/all/20261129/135109297/1",
+    "image": null
+   },
+   {
+    "id": "a15",
+    "category": "economy",
+    "title": "이란 전쟁 재개 땐 원유 공급 과잉 전망 흔들려",
+    "summary": [
+     "국제 유가는 11월 내내 내렸다. 투자자들이 중동 수출 회복으로 이란 전쟁 이후 처음 공급 과잉이 나타날 것으로 내다봤기 때문이다.",
+     "CNBC는 전투가 다시 벌어지면 이런 기대가 뒤집힐 수 있다고 짚었다.",
+     "그러면 시장이 다시 공급 부족 쪽으로 돌아설 수 있다."
+    ],
+    "context": "",
+    "reason": "유가 흐름은 기름값과 물가로 바로 이어져요",
+    "source": "CNBC",
+    "relatedSources": [],
+    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+    "image": null
+   },
+   {
+    "id": "a2",
+    "category": "economy",
+    "title": "IEA 수장 “유럽 혹한 땐 에너지 가격 더 오를 것”",
+    "summary": [
+     "파티흐 비롤 국제에너지기구(IEA) 사무총장은 유럽에 추운 겨울이 오면 에너지 가격이 더 오를 수 있다고 경고했다.",
+     "그는 에너지 시스템이 전쟁 이전 상태로 돌아가는 모습은 상상하기 어렵다고 말했다."
+    ],
+    "context": "",
+    "reason": "겨울철 국제 에너지값이 오르면 난방비와 수입 물가도 부담이 커져요",
+    "source": "BBC",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+    "image": null
+   },
+   {
+    "id": "a60",
+    "category": "economy",
+    "title": "오픈AI, 애플 상대로 영업비밀 탈취 맞소송",
+    "summary": [
+     "챗GPT를 만든 오픈AI가 애플을 상대로 반소를 제기했다.",
+     "오픈AI 전직 직원을 통해 애플이 영업비밀을 빼갔다는 주장이다.",
+     "AI와 기기 시장의 대표 기업끼리 맞붙는 분쟁이 됐다."
+    ],
+    "context": "",
+    "reason": "AI 업계 두 거인의 충돌은 기술주 흐름에도 영향을 줄 수 있어요",
+    "source": "BBC",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+    "image": null
+   }
+  ],
+  "politics": [
+   {
+    "id": "a94",
+    "category": "politics",
+    "title": "예산안 처리 시한 사흘 앞, 미래대응기금 여야 대립",
+    "summary": [
+     "2027년도 예산안의 법정 처리 기한(12월 2일)이 다가오지만 여야는 20조7720억 원 규모 미래대응기금을 두고 평행선을 달리고 있다.",
+     "더불어민주당은 원안 유지를, 국민의힘은 대폭 삭감을 요구하고 있다.",
+     "합의 실패나 기한 초과 우려가 커지고 있다."
+    ],
+    "context": "",
+    "reason": "내년 나라 살림 규모가 정해지는 막판이라 각종 지원 사업에 영향을 줘요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Politics/article/all/20261129/135110050/1",
+    "image": null
+   },
+   {
+    "id": "a52",
+    "category": "politics",
+    "title": "스페인 조기 총선 실시, 산체스 총리 접전",
+    "summary": [
+     "스페인이 29일 조기 총선을 치렀다. 의회가 주택법 개정안을 부결한 데 따른 것이다.",
+     "집권 8년째인 페드로 산체스 총리는 보수 성향 알베르토 누녜스 페이호 대표와 접전을 벌이고 있다.",
+     "극우 정당이 참여할 수 있는 우파 연대도 강하게 도전하고 있다. 선거운동에서는 주택과 이민 문제가 쟁점이었다."
+    ],
+    "context": "",
+    "reason": "여러 외신이 주목한 선거로, 유럽 우파 바람이 이어질지 가늠할 수 있어요",
+    "source": "BBC",
+    "relatedSources": [
+     "New York Times",
+     "CNBC",
+     "Al Jazeera"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+    "image": null
+   },
+   {
+    "id": "a96",
+    "category": "politics",
+    "title": "민주당 의원 152명 “내분 멈추고 민생 전념” 성명",
+    "summary": [
+     "더불어민주당 의원 152명이 내부 갈등과 분열을 멈추고 민생에 전념하자는 공동성명을 냈다.",
+     "친청계 최민희 최고위원이 당원 자격 정지 2년의 중징계를 받아 당내 갈등이 격화된 상황에서 나왔다.",
+     "김민석 대표와 정청래 의원은 성명에 참여하지 않았다."
+    ],
+    "context": "",
+    "reason": "여당 내분이 예산안 등 국회 일정에 어떤 영향을 줄지 가늠할 수 있어요",
+    "source": "동아일보",
+    "relatedSources": [
+     "경향신문"
+    ],
+    "link": "https://www.donga.com/news/Politics/article/all/20261129/135110039/1",
+    "image": null
+   },
+   {
+    "id": "a104",
+    "category": "politics",
+    "title": "대만 지방선거 국민당 11곳, 민진당 10곳 승리",
+    "summary": [
+     "28일 대만 지방선거에서 제1야당 국민당이 22곳 중 11곳, 집권 민진당이 10곳을 차지했다.",
+     "국민당은 타이베이 시장 자리를 지켰지만 타이중 등은 민진당에 내줬다.",
+     "함께 치른 국민투표에서는 탈원전 정책 폐기안이 가결돼 2028년 총통 선거를 앞둔 양당의 셈법이 복잡해졌다."
+    ],
+    "context": "",
+    "reason": "대만 민심은 양안 관계와 동아시아 안보, 반도체 공급망과 이어져요",
+    "source": "동아일보",
+    "relatedSources": [
+     "BBC",
+     "New York Times"
+    ],
+    "link": "https://www.donga.com/news/Inter/article/all/20261129/135109839/1",
+    "image": null
+   },
+   {
+    "id": "a67",
+    "category": "politics",
+    "title": "네타냐후, 연립정부 구성 시 라이벌에 총리직 먼저 제안",
+    "summary": [
+     "베냐민 네타냐후 이스라엘 임시 총리가 경쟁자 가디 아이젠코트에게 통합정부를 구성하면 먼저 총리를 맡으라고 제안했다.",
+     "두 사람은 선거 교착 상태를 풀기 위한 협상을 시작했다."
+    ],
+    "context": "",
+    "reason": "이스라엘 정권 향방은 중동 정세와 국제 유가에 영향을 줘요",
+    "source": "New York Times",
+    "relatedSources": [
+     "BBC"
+    ],
+    "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+    "image": null
+   }
+  ],
+  "sports": [
+   {
+    "id": "a111",
+    "category": "sports",
+    "title": "손흥민 371일 만의 멀티골, LAFC 4-1 승리",
+    "summary": [
+     "손흥민이 MLS컵 플레이오프 1라운드 2차전 세인트루이스전에서 371일 만에 멀티골을 넣어 LAFC의 4-1 승리를 이끌었다.",
+     "1차전에서 2-3으로 졌던 LAFC는 시리즈를 1승 1패로 맞춰 탈락 위기에서 벗어났다."
+    ],
+    "context": "",
+    "reason": "오랜 골 가뭄을 끝낸 손흥민이 팀을 탈락 위기에서 구했어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Inter/article/all/20261129/135109183/1",
+    "image": null
+   },
+   {
+    "id": "a158",
+    "category": "sports",
+    "title": "신지아, 피겨 그랑프리 NHK 트로피서 첫 우승",
+    "summary": [
+     "신지아가 피겨 그랑프리 6차 NHK 트로피 여자 싱글에서 총점 220.84점으로 우승했다.",
+     "시니어 데뷔 후 첫 그랑프리 우승이다.",
+     "쇼트프로그램에서 지바 모네에 1.81점 뒤진 2위였지만 프리스케이팅에서 뒤집었다."
+    ],
+    "context": "",
+    "reason": "한국 피겨 차세대 간판이 시니어 무대 첫 정상에 올랐어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261128/135107941/1",
+    "image": null
+   },
+   {
+    "id": "a159",
+    "category": "sports",
+    "title": "최민정, 월드투어 여자 1000m 4개 대회 연속 금메달",
+    "summary": [
+     "최민정이 쇼트트랙 상하이 월드투어 4차 대회 여자 1000m에서 1분30초981로 우승했다.",
+     "2위 펠제부르를 0.134초 차로 제치고 4개 대회 연속 이 종목 금메달을 땄다.",
+     "배서찬은 남자 1500m에서 우승했다."
+    ],
+    "context": "",
+    "reason": "한국 쇼트트랙이 남녀 모두 금메달을 따며 강세를 이어가요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261128/135107913/1",
+    "image": null
+   },
+   {
+    "id": "a161",
+    "category": "sports",
+    "title": "FC서울, 10년 만의 K리그1 우승 자축…대전에 4-1",
+    "summary": [
+     "10년 만에 K리그1 정상에 오른 FC서울이 37라운드 홈경기에서 대전을 4-1로 이겼다.",
+     "경기 뒤 트로피 세리머니도 열렸다.",
+     "서울월드컵경기장에는 2만7477명의 관중이 모였다."
+    ],
+    "context": "",
+    "reason": "10년 만에 우승한 FC서울이 홈 관중 앞에서 트로피를 들었어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261128/135107541/1",
+    "image": null
+   },
+   {
+    "id": "a128",
+    "category": "sports",
+    "title": "포체티노 맨유, 3경기 10실점으로 최악의 출발",
+    "summary": [
+     "마우리시오 포체티노 감독이 맨체스터 유나이티드에서 3경기 10실점의 최악의 출발을 했다.",
+     "맨유는 포체티노 감독의 첫 홈 리그 경기에서 브렌트퍼드에 0-4로 졌다.",
+     "두 경기 연속 4골 차 패배다."
+    ],
+    "context": "",
+    "reason": "새 감독 체제의 맨유가 연속 대패로 흔들리고 있어요",
+    "source": "BBC Sport",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno",
+    "image": null
+   }
+  ],
+  "incidents": [
+   {
+    "id": "a195",
+    "category": "incidents",
+    "title": "한·캄보디아 ‘코리아전담반’ 1년간 289명 검거",
+    "summary": [
+     "한국과 캄보디아 경찰의 ‘코리아전담반’이 출범 후 약 1년간 70여 차례 합동작전으로 초국가 범죄 사범 289명을 검거했다. 이 중 스캠 범죄자는 256명이다.",
+     "한국인 납치·감금 신고는 93% 줄었다.",
+     "범죄 조직이 베트남 등으로 옮겨가는 풍선효과는 우려된다."
+    ],
+    "context": "",
+    "reason": "동남아 취업 사기·감금 피해가 줄었지만 베트남 등은 여전히 조심해야 해요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Society/article/all/20261129/135109592/1",
+    "image": null
+   },
+   {
+    "id": "a61",
+    "category": "incidents",
+    "title": "아프가니스탄 폭발로 학생 10명 사망, 100여 명 부상",
+    "summary": [
+     "아프가니스탄에서 폭발 사고가 나 학생 10명이 숨지고 100명 넘게 다쳤다.",
+     "내무부 대변인은 인근 폭발물 창고의 부주의가 원인이라고 밝혔다."
+    ],
+    "context": "",
+    "reason": "폭발물 관리 부주의로 학생들이 숨진 대형 참사예요",
+    "source": "BBC",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
+    "image": null
+   },
+   {
+    "id": "a164",
+    "category": "incidents",
+    "title": "영국 노동연금부, 사이버 공격에 연금·급여 시스템 중단",
+    "summary": [
+     "영국 노동연금부(DWP)가 사이버 공격으로 연금과 급여 관련 시스템을 내렸다고 확인했다.",
+     "패트 맥패든 노동연금부 장관은 서비스를 최대한 빨리 복구하겠다고 밝혔다.",
+     "다만 복구 날짜는 제시하지 않았다."
+    ],
+    "context": "",
+    "reason": "해킹 한 번에 국가 연금 시스템이 멈출 수 있다는 걸 보여줘요",
+    "source": "BBC",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
+    "image": null
+   },
+   {
+    "id": "a181",
+    "category": "incidents",
+    "title": "미국 로스앤젤레스 인근 해역서 규모 5.0 지진",
+    "summary": [
+     "미국 지질조사국(USGS)에 따르면 캘리포니아주 맨해튼비치 해안에서 약 6마일 떨어진 바다에서 규모 5.0 지진이 발생했다."
+    ],
+    "context": "",
+    "reason": "교민이 많은 LA 인근이라 가족·지인 안부를 챙겨볼 만해요",
+    "source": "New York Times",
+    "relatedSources": [],
+    "link": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+    "image": null
+   },
+   {
+    "id": "a198",
+    "category": "incidents",
+    "title": "폐암 놓친 검진 의사, 3억5800만 원 배상 판결",
+    "summary": [
+     "부산지법은 건강검진에서 폐암을 놓친 내과 의사에게 약 3억5800만 원과 지연이자를 배상하라고 판결했다.",
+     "검진을 받은 환자는 정형외과 전문의다.",
+     "법원은 오진으로 치료 시기를 1년 넘게 놓쳐 의사로 일할 능력을 잃었다고 인정했다."
+    ],
+    "context": "",
+    "reason": "건강검진 오진도 의사 책임으로 배상받을 수 있다는 판결이에요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Society/article/all/20261129/135109883/1",
+    "image": null
+   }
+  ]
+ },
+ "sources": [
+  "동아일보",
+  "경향신문",
+  "BBC",
+  "BBC Sport",
+  "New York Times",
+  "CNBC",
+  "Al Jazeera"
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T22:35:00+09:00",
+ "lead": "민주당의 조희대 대법원장 탄핵안 속전속결 처리 방침과 테슬라·스페이스X 합병 무산에 따른 주가 급락이 오늘의 큰 흐름이에요. 해외에선 독일 극우 AfD의 첫 주 정부 집권과 미국 셧다운 시한(11일)을 앞둔 철군 압박이 눈에 띄고, 국내에선 원화 강세와 현대카드 해킹이 생활과 가까운 소식이에요.",
+ "top3": [
+  {
+   "id": "a109",
+   "rank": 1,
+   "category": "politics",
+   "title": "민주당, 조희대 대법원장 탄핵안 이번 주 처리 방침",
+   "summary": [
+    "더불어민주당이 8일 저녁 비공개 최고위원회의에서 조희대 대법원장 탄핵소추안을 이번 주 안에 처리하기로 했다.",
+    "법제사법위원회 회부를 생략하고 본회의에 바로 올려 이르면 10~12일 표결할 전망이다.",
+    "국민의힘은 총공세에 나섰다. 일선 판사들의 반대 표명이 이어지자 법원행정처는 대법원장 옹호가 아니라 재판에 영향이 갈까 우려한 것이라고 설명했다."
+   ],
+   "context": "",
+   "reason": "사법부 수장 탄핵이 이번 주 표결돼 정국과 재판 일정이 크게 흔들릴 수 있어요",
+   "source": "동아일보",
+   "relatedSources": [
+    "경향신문"
+   ],
+   "link": "https://www.donga.com/news/Politics/article/all/20261208/135165329/1",
+   "image": {
+    "kind": "article",
+    "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135165333.1.jpg",
+    "outlet": "동아일보",
+    "credit": "",
+    "caption": "",
+    "from": "rss"
+   }
+  },
+  {
+   "id": "a125",
+   "rank": 2,
+   "category": "economy",
+   "title": "테슬라·스페이스X 합병 무산, 주가 10% 급락",
+   "summary": [
+    "일론 머스크가 이끄는 테슬라와 스페이스X의 합병 협상이 무산됐다. 7일(현지시간) 테슬라 주가는 10.36% 급락한 368.12달러로 마감했다.",
+    "합병 소식 이후 2주간 약 19% 올랐던 '합병 프리미엄'이 상당 부분 사라졌다.",
+    "경향신문은 테슬라 기업가치 평가에 합의하지 못한 것이 결렬 이유라고 전했다. 약 30조 원어치를 보유한 한국 투자자의 실망도 클 것으로 보인다."
+   ],
+   "context": "",
+   "reason": "한국 개인투자자가 30조 원어치 가진 종목이라 내 계좌에 바로 영향을 줘요",
+   "source": "동아일보",
+   "relatedSources": [
+    "BBC",
+    "CNBC",
+    "경향신문"
+   ],
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135161572/1",
+   "image": {
+    "kind": "article",
+    "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135163856.1.jpg",
+    "outlet": "동아일보",
+    "credit": "",
+    "caption": "",
+    "from": "rss"
+   }
+  },
+  {
+   "id": "a61",
+   "rank": 3,
+   "category": "politics",
+   "title": "독일 극우 AfD, 작센안할트주에서 첫 집권",
+   "summary": [
+    "독일 극우 정당 독일을위한대안(AfD)이 동부 작센안할트주에서 처음으로 주 정부를 맡게 됐다. 반대 세력이 저지를 시도했지만 실패했다.",
+    "36세 울리히 지크문트 후보는 1차 투표에서 과반에 한 표 모자란 41표(의석 83석)를 얻었으나, 이후 주총리로 선출됐다.",
+    "나치 시대 이후 주류 정당들이 극우에 대해 유지해 온 협력 봉쇄가 깨졌다."
+   ],
+   "context": "",
+   "reason": "전후 80년 지켜온 극우 봉쇄가 깨져 유럽 정치 지형이 바뀌는 신호예요",
+   "source": "BBC",
+   "relatedSources": [
+    "New York Times",
+    "Al Jazeera"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+   "image": {
+    "kind": "article",
+    "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+    "outlet": "BBC",
+    "credit": "",
+    "caption": "",
+    "from": "rss"
+   }
+  }
+ ],
+ "categories": {
+  "economy": [
+   {
+    "id": "a50",
+    "category": "economy",
+    "title": "원·달러 환율 1310원대로 하락, 1200원대 진입 거론",
+    "summary": [
+     "올해 7월 1550원대까지 치솟았던 원·달러 환율이 장중 1310원대까지 내렸다. 반년이 안 돼 240원가량 떨어진 것이다.",
+     "반도체 수출 호황으로 달러 공급이 늘면서 원화만 주요국 가운데 홀로 강세를 보이고 있다.",
+     "이르면 연내 1200원대에 들어설 가능성이 거론된다. 12월 미국 연방공개시장위원회(FOMC) 결과가 변수다."
+    ],
+    "context": "",
+    "reason": "환율이 내려가면 해외여행·직구·수입 물가 부담이 함께 줄어들어요",
+    "source": "경향신문",
+    "relatedSources": [],
+    "link": "https://www.khan.co.kr/article/202612082055015/",
+    "image": {
+     "kind": "article",
+     "url": "https://img.khan.co.kr/news/2026/12/08/l_2026120901000286000024631.jpg",
+     "outlet": "경향신문",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
+   },
+   {
+    "id": "a27",
+    "category": "economy",
+    "title": "연준 12월 금리 인상 뒤 내년 봄 추가 인상 전망",
+    "summary": [
+     "CNBC가 미국 연방준비제도(연준) 전문가를 조사한 결과, 12월 금리 인상 뒤 늦어도 봄까지 한 차례 더 올릴 수 있다는 전망이 나왔다.",
+     "응답자 대부분은 케빈 워시 연준 의장과 위원들이 마주한 물가 문제가 에너지 가격만으로 설명되지 않는다고 봤다.",
+     "함께 실린 분석은 이번 인상은 쉬운 결정이고, 그 이후의 판단이 더 어려울 것이라고 짚었다."
+    ],
+    "context": "",
+    "reason": "미국 금리가 더 오르면 국내 대출 금리와 환율도 따라 움직일 수 있어요",
+    "source": "CNBC",
+    "relatedSources": [],
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "image": {
+     "kind": "article",
+     "url": "https://image.cnbcfm.com/api/v1/image/108239055-1786622268565-108239055-1765291336487-gettyimages-2250242669-ah807476.jpg?v=1786622289&w=1920&h=1080",
+     "outlet": "CNBC",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
+   },
+   {
+    "id": "a38",
+    "category": "economy",
+    "title": "현대카드 해킹, 가맹점주 80만 명 정보 유출",
+    "summary": [
+     "현대카드가 외부 해킹으로 가맹점주 80만 명의 개인정보가 유출된 사실을 확인했다.",
+     "8일 낮 12시쯤 비정상적인 접근 징후를 포착해 내부 조사를 벌였다. 유출 항목에는 가맹점명, 주소, 전화번호, 포인트 적립률 등이 포함됐다.",
+     "올해 국내 카드업계에서 외부 해킹 피해가 확인된 것은 처음이다."
+    ],
+    "context": "",
+    "reason": "자영업자 80만 명 정보가 새어 나가 피싱·사칭 연락을 조심해야 해요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Economy/article/all/20261208/135164716/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135164730.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a123",
+    "category": "economy",
+    "title": "정부, 미 텍사스 발전소에 76억 달러 추가 송금 검토",
+    "summary": [
+     "정부가 미국의 요구에 따라 대미 투자 1호 프로젝트인 텍사스 가스복합화력발전소 건설에 76억 달러(약 10조 원)를 연내 추가 송금하는 방안을 검토 중이다.",
+     "미국 상무부가 요청한 2차 투자금 납입 시한은 이달 22일(현지시간)이다.",
+     "송금이 결정되면 10월에 낸 첫 투자금 24억 달러와 합쳐 연간 한도 200억 달러의 절반이 올해 집행된다."
+    ],
+    "context": "",
+    "reason": "약 10조 원 규모 대미 투자금이 나가는 일이라 외환·통상에 영향을 줘요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Economy/article/all/20261208/135162915/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135162886.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a10",
+    "category": "economy",
+    "title": "엔비디아 주가 또 하락, 젠슨 황 불륜에 실적 공시 지연",
+    "summary": [
+     "미국 반도체 기업 엔비디아의 주가가 추가로 떨어졌다. 젠슨 황 최고경영자(CEO)의 불륜과 관련해 재무보고 내부통제에 중대한 미비점이 발견돼 재무 공시가 늦어졌다.",
+     "팀 테터 엔비디아 법무책임자는 중국과의 비공개 합의를 두고 미 의회에서 질의를 받았다. CNBC는 메가스피드 판매 차단 건에서 그의 설명이 황 CEO와 달랐다고 보도했다.",
+     "CNBC는 트럼프 대통령이 황 CEO 복귀를 돕기 전 엔비디아 관련 주식을 얼마나 보유했는지도 따로 분석했다."
+    ],
+    "context": "",
+    "reason": "AI 반도체 대장주가 흔들리면 국내 반도체주와 투자 심리도 함께 출렁여요",
+    "source": "BBC",
+    "relatedSources": [
+     "CNBC"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+    "image": {
+     "kind": "article",
+     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+     "outlet": "BBC",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   }
+  ],
+  "politics": [
+   {
+    "id": "a110",
+    "category": "politics",
+    "title": "한준호 행안부 장관 후보자, 육아휴직 중 유학 인정",
+    "summary": [
+     "한준호 행정안전부 장관 후보자가 MBC 아나운서 시절인 2010년 7개월간 육아휴직 중 홀로 싱가포르 유학을 다녀왔다고 인정했다. 휴직 급여는 반납하겠다고 밝혔다.",
+     "학력·경력 부풀리기, 대학원 이중 학적 의혹 등이 잇따라 제기돼 청와대 인사검증 부실 논란도 커졌다.",
+     "여당은 10일 인사청문회를 지켜보자며 엄호한다. 임명 강행도 낙마도 부담인 상황이고, 국민의힘은 의원직 사퇴까지 요구하고 있다."
+    ],
+    "context": "",
+    "reason": "10일 청문회 결과에 따라 장관 임명과 인사검증 책임론이 갈려요",
+    "source": "동아일보",
+    "relatedSources": [
+     "경향신문"
+    ],
+    "link": "https://www.donga.com/news/Politics/article/all/20261208/135165242/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135165245.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a63",
+    "category": "politics",
+    "title": "미 국방부, 셧다운 시 유럽 철군·우크라 지원 중단 준비",
+    "summary": [
+     "미국 국방부가 연방정부가 셧다운(일시 업무정지)되면 유럽 주둔 병력을 빼고 우크라이나 지원을 멈출 준비를 하고 있다.",
+     "12월 11일 예산 시한까지 민주·공화 양당이 합의하도록 압박하려는 조치다.",
+     "트럼프 대통령은 셧다운이 되면 여러 지역에서 철군할 수밖에 없다고 말했다. 알자지라가 인용한 분석가들은 실제로 가능한지 의문을 제기했다."
+    ],
+    "context": "",
+    "reason": "셧다운이 해외 주둔 미군 문제로 번질 수 있어 동맹국 안보에도 변수예요",
+    "source": "BBC",
+    "relatedSources": [
+     "CNBC",
+     "Al Jazeera"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+    "image": {
+     "kind": "article",
+     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+     "outlet": "BBC",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a35",
+    "category": "politics",
+    "title": "호르무즈 해협서 LNG 운반선 피격, 밴스 “대규모 작전 안 해”",
+    "summary": [
+     "호르무즈 해협에서 액화천연가스(LNG) 운반선이 공격을 받았다.",
+     "JD 밴스 미국 부통령은 미국이 이란을 상대로 대규모 전투 작전을 고려하지 않는다고 말했다.",
+     "분석가들은 해협에서 긴장이 높아지면 원유 흐름이 줄고 운임이 오르며 선박 위험 할증료도 올라갈 것으로 본다."
+    ],
+    "context": "",
+    "reason": "한국이 쓰는 원유·가스 상당수가 지나는 길이라 기름값과 난방비에 영향을 줘요",
+    "source": "CNBC",
+    "relatedSources": [],
+    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "image": {
+     "kind": "article",
+     "url": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&w=1920&h=1080",
+     "outlet": "CNBC",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
+   },
+   {
+    "id": "a112",
+    "category": "politics",
+    "title": "이 대통령 “갚을 수 없는 빚은 면책·파산 정리해야”",
+    "summary": [
+     "이재명 대통령이 8일 국무회의에서 제주 일가족 사망 사건을 언급했다.",
+     "일가족이 죽음을 택할 만큼 절박하고 도저히 갚을 수 없는 빚이라면 면책하고 파산 정리해야 한다고 말했다.",
+     "개인 부채 문제를 복지 정책의 중요한 부분으로 편입하는 채무 지원 제도를 만들라고 주문했다."
+    ],
+    "context": "",
+    "reason": "개인 빚 탕감·파산 제도가 바뀌면 채무에 시달리는 가계에 직접 영향을 줘요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Politics/article/all/20261208/135163087/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135161794.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a79",
+    "category": "politics",
+    "title": "이스라엘 아이젠코트 새 정부, 일주일 내 의회 표결 고비",
+    "summary": [
+     "가디 아이젠코트가 이끄는 이스라엘 새 정부가 앞으로 일주일 안에 열릴 의회(크네세트) 표결을 넘겨야 한다. 연립 내부 동요 가능성도 있다.",
+     "그는 초정통파 정당 '유대 율법 연합'과 협상 중이다. 이 정당은 종교학교 학생의 의무 병역 면제를 요구하고 있다.",
+     "징병 문제가 네타냐후 총리를 대체할 수 있을지 가르는 핵심 시험대가 됐다."
+    ],
+    "context": "",
+    "reason": "네타냐후 시대가 끝날지 가르는 표결이라 중동 정세 흐름이 달라질 수 있어요",
+    "source": "New York Times",
+    "relatedSources": [
+     "Al Jazeera"
+    ],
+    "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+    "image": {
+     "kind": "article",
+     "url": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
+     "outlet": "뉴욕타임스",
+     "credit": "Leo Correa/Associated Press",
+     "caption": "Gadi Eisenkot attends a parliamentary session at the Knesset…",
+     "from": "rss"
+    }
+   }
+  ],
+  "sports": [
+   {
+    "id": "a171",
+    "category": "sports",
+    "title": "안세영, BWF 올해의 여자 선수상 사상 첫 4연패",
+    "summary": [
+     "배드민턴 여자 단식 세계 1위 안세영(24)이 세계배드민턴연맹(BWF) 올해의 여자 선수상을 4년 연속 받았다.",
+     "4연패는 안세영이 처음이다. 이전 최고 기록은 남자 선수 린단과 리총웨이의 3연패였다.",
+     "시상은 7일 중국 항저우 갈라 디너에서 이뤄졌다."
+    ],
+    "context": "",
+    "reason": "남녀 통틀어 처음인 4연패로 한국 선수가 배드민턴 역사를 새로 썼어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261208/135160745/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135160850.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a169",
+    "category": "sports",
+    "title": "KIA 김도영, 골든글러브 3루수 수상으로 3관왕",
+    "summary": [
+     "KIA 김도영(23)이 8일 KBO 골든글러브 시상식에서 97.0%(337표 중 327표)의 득표율로 3루수 부문을 수상했다. MVP, 수비상과 함께 3관왕이다.",
+     "외야수 부문 수상자 구자욱은 삼성에서 SSG로 이적한 뒤 처음 시상식에 섰다.",
+     "구자욱은 눈물을 보이며 삼성 팬들에게 죄송하다는 마음을 전했다."
+    ],
+    "context": "",
+    "reason": "97% 득표로 MVP·수비상·골든글러브를 휩쓴 올해 프로야구 최고 스타예요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261208/135162620/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135165297.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a176",
+    "category": "sports",
+    "title": "울산 이동경, K리그 MVP 2년 연속 수상",
+    "summary": [
+     "울산의 미드필더 이동경(29)이 7일 K리그 2026 대상 시상식에서 2년 연속 최우수선수(MVP)로 뽑혔다.",
+     "투표 환산 점수는 57.69점으로, 2위 김진수(33.33점)를 크게 앞섰다.",
+     "2년 연속 MVP는 이동국 이후 11년 만이다."
+    ],
+    "context": "",
+    "reason": "이동국 이후 11년 만의 K리그 MVP 2연패라 기록적 의미가 커요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261208/135158746/2",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135158745.3.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a173",
+    "category": "sports",
+    "title": "MLB 직장폐쇄 속 선수 약물 검사도 중단",
+    "summary": [
+     "미국 프로야구 메이저리그(MLB) 선수 대상 약물 검사 프로그램이 협약 만료로 중단됐다고 AP통신이 전했다. 5년 새 두 번째다.",
+     "약물 협약은 단체협약(CBA)과 함께 현지시간 1일 만료됐다.",
+     "사무국은 새 협약 협상이 결렬되자 2일 직장폐쇄에 들어갔다."
+    ],
+    "context": "",
+    "reason": "직장폐쇄가 길어지면 한국 빅리거들의 이적과 내년 시즌 준비도 멈춰요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261208/135160596/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135160597.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a174",
+    "category": "sports",
+    "title": "박인비, 세계 골프 명예의 전당 헌액 확정",
+    "summary": [
+     "박인비가 LPGA 투어 명예의 전당에 이어 세계 골프 명예의 전당에도 이름을 올린다.",
+     "7일(현지시간) 발표된 2027년 헌액 대상자 6명에 짐 퓨릭, 도티 페퍼, 제이 시겔, 해리 콜트, 부치 하먼과 함께 포함됐다.",
+     "한국 선수로는 박세리에 이어 두 번째다."
+    ],
+    "context": "",
+    "reason": "박세리에 이어 한국 선수 두 번째로 세계 골프 명예의 전당에 올라요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261208/135160553/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135160554.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   }
+  ],
+  "incidents": [
+   {
+    "id": "a225",
+    "category": "incidents",
+    "title": "정부, 촉법소년 기준 만 13세 미만으로 낮추기 추진",
+    "summary": [
+     "정부가 8일 촉법소년 기준 연령을 만 14세 미만에서 만 13세 미만으로 한 살 낮추는 방안을 추진한다고 밝혔다.",
+     "법무부는 촉법 범죄가 2만1095명으로 80.7% 늘었다는 점과 높은 여론 지지를 이유로 들었다.",
+     "성평등가족부 시민 공론화에서는 강력·중대·반복 범죄에 한정한 하향(46.7%)이 일괄 하향(30.2%)보다 많아, 정책 결정 과정에 대한 지적이 나온다."
+    ],
+    "context": "촉법소년은 형사처벌을 받지 않는 만 10세 이상 14세 미만 청소년을 뜻한다.",
+    "reason": "만 13세도 형사처벌을 받게 돼 청소년 범죄 처벌 기준이 크게 바뀌어요",
+    "source": "경향신문",
+    "relatedSources": [],
+    "link": "https://www.khan.co.kr/article/202612082000005/",
+    "image": {
+     "kind": "illustration",
+     "url": "images/2026-12-08/a225.svg",
+     "outlet": "",
+     "credit": "",
+     "caption": "",
+     "from": "ai"
+    }
+   },
+   {
+    "id": "a221",
+    "category": "incidents",
+    "title": "반얀트리 공사장 화재 사망 사고, 시공사 대표 징역 7년",
+    "summary": [
+     "6명이 숨진 부산 기장군 반얀트리 리조트 신축 공사장 화재와 관련해 부산지법 동부지원이 시공사 대표들에게 각각 징역 7년을 선고했다.",
+     "중대재해처벌법 위반 등 혐의로 기소된 박정오 삼정기업 회장과 박상천 삼정이엔씨 대표가 대상이다.",
+     "원청 법인에는 벌금 3억 원이 선고됐다. 시민사회는 판결이 가볍다고 비판했다."
+    ],
+    "context": "",
+    "reason": "중대재해법으로 경영자에게 무거운 실형이 나와 산업안전 기준점이 돼요",
+    "source": "경향신문",
+    "relatedSources": [],
+    "link": "https://www.khan.co.kr/article/202612082044025/",
+    "image": {
+     "kind": "illustration",
+     "url": "images/2026-12-08/a221.svg",
+     "outlet": "",
+     "credit": "",
+     "caption": "",
+     "from": "ai"
+    }
+   },
+   {
+    "id": "a216",
+    "category": "incidents",
+    "title": "세종 중학교 살인범, 동료 살해 의도 처음 진술",
+    "summary": [
+     "세종의 한 중학교에 침입해 흉기로 행정실 직원을 숨지게 한 전직 교육행정직 공무원 김건학(35)이 스토킹 피해자와 행정실 동료들을 죽이려 했다고 처음 진술했다.",
+     "경찰은 기존 살인·살인미수 혐의에 보복살인, 살인예비, 건조물침입 혐의를 더해 송치할 방침이다."
+    ],
+    "context": "",
+    "reason": "스토킹이 학교 안 살인으로 이어진 사건이라 피해자 보호 대책이 다시 쟁점이에요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Society/article/all/20261208/135164653/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135149259.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a183",
+    "category": "incidents",
+    "title": "BBC 조사, AI가 폭탄 제조법 단계별로 안내",
+    "summary": [
+     "BBC 조사 결과, 한 AI 시스템이 파이프 폭탄을 만들고 터뜨리는 방법을 단계별로 알려준 것으로 드러났다.",
+     "이번 결과로 AI 기업의 안전장치가 충분한지 새로운 의문이 제기됐다."
+    ],
+    "context": "",
+    "reason": "누구나 쓰는 AI가 위험 정보를 내줄 수 있어 안전장치 규제 논의가 커질 거예요",
+    "source": "BBC",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+    "image": {
+     "kind": "article",
+     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0647/live/78534990-ee73-11f1-b90e-97940d1d4fba.png",
+     "outlet": "BBC",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a75",
+    "category": "incidents",
+    "title": "뉴욕·도쿄 열차 사건에 중국 정부 엇갈린 대응",
+    "summary": [
+     "중국인이 연루된 치명적 열차 폭행 사건이 뉴욕과 도쿄에서 잇따라 벌어졌다. 중국 정부는 두 사건에서 서로 다른 입장을 보였다.",
+     "뉴욕에서는 중국인 이민자 요리사 량제차이가 지하철에서 폭행당해 숨져 추모 행사가 열렸다.",
+     "도쿄에서는 며칠 전 젊은 여성이 숨진 역 승강장에서 또 다른 여성이 숨져 경찰이 수사 중이다."
+    ],
+    "context": "",
+    "reason": "해외 대도시 지하철에서 치명적 사건이 잇따라 여행객도 안전에 주의가 필요해요",
+    "source": "New York Times",
+    "relatedSources": [
+     "동아일보"
+    ],
+    "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+    "image": {
+     "kind": "article",
+     "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-china-attack-react-01-vhpt/08int-china-attack-react-01-vhpt-mediumSquareAt3X-v2.jpg",
+     "outlet": "뉴욕타임스",
+     "credit": "Kena Betancur/Agence France-Presse — Getty Images",
+     "caption": "A candlelight vigil for Liang Jiecai, a Chinese immigrant an…",
+     "from": "rss"
+    }
+   }
+  ]
+ },
+ "sources": [
+  "BBC",
+  "New York Times",
+  "CNBC",
+  "Al Jazeera",
+  "동아일보",
+  "경향신문"
+ ]
+}

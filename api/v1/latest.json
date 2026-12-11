@@ -1,30 +1,29 @@
 {
  "schemaVersion": 1,
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T10:40:00+09:00",
- "lead": "국회의 첫 현직 대법원장 탄핵소추와 미국 연준의 금리 인상이 오늘의 큰 흐름이에요. 금리 인상 여파로 뉴욕증시와 코스피가 함께 급락했고, 해외에선 최장수 총리 네타냐후가 물러나고 아이젠코트가 이스라엘 새 총리가 됐어요.",
+ "generatedAt": "2026-12-11T15:40:00+09:00",
+ "lead": "대법원장 탄핵안을 둘러싼 여야 충돌과 뉴욕증시 급락이 오늘의 큰 흐름이에요. 해외에선 네타냐후 시대가 끝나고 이스라엘 아이젠코트 정부가 첫발을 뗐고, 국내에선 반도체 덕에 12월 초 수출이 역대 최대를 기록했어요.",
  "top3": [
   {
-   "id": "a143",
+   "id": "a138",
    "rank": 1,
    "category": "politics",
-   "title": "국회, 헌정사상 첫 현직 대법원장 탄핵소추안 가결",
+   "title": "조희대 대법원장 탄핵안 통과 후 여야 충돌 계속",
    "summary": [
-    "국회가 10일 헌정사상 처음으로 현직 조희대 대법원장 탄핵소추안을 가결했다.",
-    "더불어민주당은 사법부 독립 훼손을 이유로 들었고, 국민의힘은 헌법재판소에 신속한 각하·기각을 촉구했다.",
-    "조 대법원장은 대국민 담화로 탄핵 사유를 반박했다. 법원 내부에서는 재판 독립 침해라는 반발이 커지고 있다.",
-    "헌재는 11일 오후 첫 브리핑을 연다."
+    "범여권 주도로 조희대 대법원장 탄핵소추안이 국회 본회의를 통과한 뒤 여야 충돌이 이어지고 있다.",
+    "국민의힘은 헌법재판소 앞에서 의원총회를 열어 항의했다. 조정식 국회의장 고발도 검토하겠다고 했다.",
+    "헌재는 재판관 간담회에서 신속 심리를 예고했고, 14일 전담연구팀 구성을 논의한다. 대학가 시국선언과 김형오 전 의장의 개헌자문위원장 사직도 이어졌다."
    ],
    "context": "",
-   "reason": "사법부 수장 탄핵은 처음이라 정국과 재판 운영이 크게 흔들려요",
+   "reason": "사법부 수장 탄핵을 두고 헌재 심리가 시작돼 정국을 좌우해요",
    "source": "경향신문",
    "relatedSources": [
     "동아일보"
    ],
-   "link": "https://www.khan.co.kr/article/202612102203005/",
+   "link": "https://www.khan.co.kr/article/202612111130001/",
    "image": {
     "kind": "article",
-    "url": "https://img.khan.co.kr/news/2026/12/10/khan_M4ojUE.jpeg",
+    "url": "https://img.khan.co.kr/news/2026/12/11/rcv.YNA.20261211.PYH2026121101720001300_P1.jpg",
     "outlet": "경향신문",
     "credit": "",
     "caption": "",
@@ -32,54 +31,54 @@
    }
   },
   {
-   "id": "a22",
+   "id": "a17",
    "rank": 2,
    "category": "economy",
-   "title": "연준, 기준금리 0.25%p 인상…내년 추가 인상 시사",
+   "title": "뉴욕증시 급락, S&P500 3% 가까이 하락",
    "summary": [
-    "미국 연방준비제도(연준)가 기준금리를 0.25%포인트 올렸다.",
-    "연준은 내년에도 두세 차례 더 올릴 수 있다고 내다봤다. 고용시장을 해치지 않으면서 물가를 잡겠다는 뜻이다.",
-    "주가가 떨어지자 도널드 트럼프 대통령은 이번 정책이 비합리적이라고 공개 비판했다.",
-    "케빈 워시 연준 의장은 투자자 기대와 백악관 압박 사이에서 균형을 잡아야 하는 처지가 됐다."
+    "10일(현지시간) 뉴욕증시에서 S&P500 지수가 3% 가까이 떨어졌다. 약 3주 만에 가장 큰 하루 낙폭이다.",
+    "다우존스 지수는 약 1587포인트(3.1%) 하락했다.",
+    "투자자들이 추가 금리 인상과 AI 성장 둔화를 걱정했다. 케빈 워시 의장의 미국 연방준비제도(연준)는 금리 인상을 이어가고 있고, 11월 물가 상승률은 3.7%였다."
    ],
    "context": "",
-   "reason": "미국 금리가 오르면 환율과 국내 대출 금리에도 부담이 커져요",
+   "reason": "미국 금리 인상 우려가 오늘 코스피와 내 투자 계좌에도 번질 수 있어요",
    "source": "New York Times",
    "relatedSources": [
     "경향신문",
-    "동아일보"
+    "BBC"
    ],
-   "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+   "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
    "image": {
-    "kind": "article",
-    "url": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-fed-flph/10dc-fed-flph-mediumSquareAt3X.jpg",
-    "outlet": "뉴욕타임스",
-    "credit": "Anna Moneymaker/Getty Images",
-    "caption": "Federal Reserve Chair Kevin Warsh sought to convey an urgenc…",
-    "from": "rss"
+    "kind": "illustration",
+    "url": "images/2026-12-11/a17.svg",
+    "outlet": "",
+    "credit": "",
+    "caption": "",
+    "from": "ai"
    }
   },
   {
    "id": "a61",
    "rank": 3,
    "category": "politics",
-   "title": "이스라엘 새 총리에 아이젠코트, 네타냐후 퇴진",
+   "title": "이스라엘 아이젠코트 신임 총리, 첫 내각회의 주재",
    "summary": [
-    "가디 아이젠코트 전 군 참모총장이 소수 정부 신임 투표를 통과해 이스라엘 총리에 올랐다.",
-    "최장수 총리였던 베냐민 네타냐후는 물러났다. 66세인 아이젠코트는 이스라엘 15대 총리로 취임해 국가 노선을 바꾸겠다고 다짐했다.",
-    "각국 정상들은 환영했고, 미국 민주당과 미국 내 유대인 사회는 기대와 신중함이 섞인 반응을 보였다."
+    "가디 아이젠코트 이스라엘 총리가 취임 후 첫 내각회의를 주재했다. 군 참모총장 출신이다.",
+    "다양한 정당이 모인 연합이 소수 정부를 꾸려 최장수 총리인 벤야민 네타냐후를 대체했다.",
+    "아이젠코트 총리는 나라의 방향을 바꾸겠다고 다짐했다. 도널드 트럼프 미국 대통령은 축하하며 그를 백악관에 초청했다."
    ],
    "context": "",
-   "reason": "정권 교체로 중동 전쟁과 유가 흐름이 바뀔 수 있어요",
+   "reason": "네타냐후 퇴장으로 이란 전쟁과 국제유가 흐름이 바뀔 수 있어요",
    "source": "BBC",
    "relatedSources": [
     "New York Times",
-    "Al Jazeera"
+    "Al Jazeera",
+    "동아일보"
    ],
    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
    "image": {
     "kind": "article",
-    "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
+    "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
     "outlet": "BBC",
     "credit": "",
     "caption": "",
@@ -90,73 +89,97 @@
  "categories": {
   "economy": [
    {
-    "id": "a47",
+    "id": "a4",
     "category": "economy",
-    "title": "코스피 장 초반 4% 급락, 매도 사이드카 발동",
+    "title": "엔비디아 CEO, 밀수 논란에 AI칩 판매 방식 바꾼다",
     "summary": [
-     "11일 코스피가 장 초반 4% 넘게 떨어져 오전 9시 7분께 매도 사이드카가 발동됐다.",
-     "당시 코스피200선물은 전날보다 5.22% 내린 777.42였다. 코스피는 3.95% 내린 5139.76으로 출발했다.",
-     "코스피 매도 사이드카는 지난달 25일 이후 보름여 만이다."
+     "젠슨 황 엔비디아 최고경영자(CEO)가 미국 의원들에게 AI 반도체 판매 방식을 바꾸겠다고 밝혔다.",
+     "일부 칩이 중국으로 밀수됐다고 인정한 지 며칠 만이다.",
+     "엔비디아는 황 CEO의 보수를 1달러로 깎았고 벌금 가능성도 경고했다. 의회 감시가 강해지며 주가는 그의 깜짝 복귀 이후 오른 폭을 모두 반납했다."
     ],
-    "context": "사이드카는 선물 가격이 급변할 때 프로그램 매매 호가 효력을 잠시 멈추는 제도다.",
-    "reason": "주식·연금 투자자의 자산이 오늘 아침 바로 출렁이고 있어요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Economy/article/all/20261211/135182017/2",
+    "context": "",
+    "reason": "AI 반도체 대장주가 흔들리면 삼성전자·SK하이닉스 주가에도 영향을 줘요",
+    "source": "BBC",
+    "relatedSources": [
+     "New York Times",
+     "CNBC",
+     "동아일보"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
     "image": {
      "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135182018.2.jpg",
-     "outlet": "동아일보",
+     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+     "outlet": "BBC",
      "credit": "",
      "caption": "",
      "from": "rss"
     }
    },
    {
-    "id": "a17",
+    "id": "a53",
     "category": "economy",
-    "title": "뉴욕증시 급락…S&P500 2.9%, 다우 3.1% 하락",
+    "title": "12월 초순 수출 83% 급증, 역대 최대 기록",
     "summary": [
-     "10일 뉴욕증시가 금리 추가 인상 우려와 AI 인프라 자금 조달 걱정으로 크게 떨어졌다.",
-     "S&P500 지수는 약 2.9%, 나스닥 지수는 약 3% 내렸다.",
-     "다우존스 지수는 약 1,587포인트(3.1%) 하락했고, 엔비디아는 5.5%가량 떨어졌다."
+     "관세청에 따르면 12월 1~10일 수출액(통관 기준 잠정)은 377억 달러로 지난해 같은 기간보다 83.4% 늘었다.",
+     "반도체 수출이 급증하면서 초순 수출액과 무역흑자 모두 역대 최대를 기록했다.",
+     "전체 수출에서 반도체가 차지하는 비중은 48%대로 절반에 가깝다."
     ],
     "context": "",
-    "reason": "미국 주식 투자자가 많아 해외주식 계좌에 직접 영향을 줘요",
-    "source": "New York Times",
-    "relatedSources": [
-     "경향신문",
-     "동아일보"
-    ],
-    "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+    "reason": "반도체 덕에 수출이 크게 늘었지만 한 품목 쏠림도 커졌어요",
+    "source": "경향신문",
+    "relatedSources": [],
+    "link": "https://www.khan.co.kr/article/202612111022001/",
     "image": {
-     "kind": "illustration",
-     "url": "images/2026-12-11/a17.svg",
-     "outlet": "",
+     "kind": "article",
+     "url": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20261211.46b9b8f6932d4db38ccd1a71bff911be_P1.jpg",
+     "outlet": "경향신문",
      "credit": "",
      "caption": "",
-     "from": "ai"
+     "from": "og:image"
     }
    },
    {
-    "id": "a40",
+    "id": "a27",
     "category": "economy",
-    "title": "12월 1~10일 수출 377억 달러, 동기간 역대 최대",
+    "title": "미국·이스라엘 정치 변화에 국제유가 하락",
     "summary": [
-     "관세청에 따르면 12월 1~10일 수출은 377억 달러로 1년 전보다 83.4% 늘었다. 같은 기간 기준 역대 최대다.",
-     "반도체 수출이 181억 달러로 전체의 48.1%를 차지했다.",
-     "수입은 265억 달러로 28.7% 늘었고, 무역수지는 111억 달러 흑자였다."
+     "11일 국제유가가 하락했다. 미국과 이스라엘의 정치 변화로 이란 전쟁이 누그러질 것이라는 기대가 커졌다.",
+     "전날 브렌트유는 배럴당 90.18달러, 서부텍사스산원유(WTI)는 81.91달러에 마감했다.",
+     "중동 유조선 공격 우려가 있었지만 공급 과잉 압력이 이를 상쇄했다."
     ],
     "context": "",
-    "reason": "증시 불안 속에도 반도체 수출이 한국 경제를 받치고 있어요",
-    "source": "동아일보",
+    "reason": "유가가 내리면 몇 주 뒤 주유비와 물가 부담이 줄어들 수 있어요",
+    "source": "CNBC",
     "relatedSources": [
      "경향신문"
     ],
-    "link": "https://www.donga.com/news/Economy/article/all/20261211/135182428/1",
+    "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
     "image": {
      "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135182429.1.jpg",
+     "url": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080",
+     "outlet": "CNBC",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
+   },
+   {
+    "id": "a42",
+    "category": "economy",
+    "title": "강남4구 아파트값, 올해 상승분 반납 눈앞",
+    "summary": [
+     "서울 강남4구 아파트값의 올해 누적 상승률이 0.46%까지 낮아졌다. 연초 이후 오른 폭을 모두 내줄 가능성이 커졌다.",
+     "일부 단지에서는 최고가보다 10% 넘게 낮은 거래도 나왔다.",
+     "전문가들은 세금 부담에 따른 약세가 내년까지 갈 수 있다고 본다. 다만 전세시장이 불안해 추세적 하락으로 보기는 어렵다고 했다."
+    ],
+    "context": "",
+    "reason": "집을 사거나 팔 계획이라면 강남 집값 약세 흐름을 알아둬야 해요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Economy/article/all/20261211/135184237/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135184238.1.jpg",
      "outlet": "동아일보",
      "credit": "",
      "caption": "",
@@ -164,120 +187,49 @@
     }
    },
    {
-    "id": "a57",
+    "id": "a132",
     "category": "economy",
-    "title": "내년부터 고가주택·고액 주담대 위험가중치 상향",
+    "title": "중국 딥시크, 기업가치 2500억 달러로 상하이 상장 추진",
     "summary": [
-     "금융당국이 내년부터 주택담보대출 4억 원 초과, 25억 원 초과 주택 담보 대출 등의 위험가중치를 높이기로 했다.",
-     "DSR(총부채원리금상환비율)이 35%를 넘으면 가중치가 3배로 오른다.",
-     "지방 비규제지역은 현행 기준을 유지한다. 10일 확대거시경제금융회의에서 논의됐다."
+     "중국 AI 스타트업 딥시크가 내년 2월 초까지 상하이 증시 상장 서류를 낼 계획이라고 로이터통신이 소식통을 인용해 보도했다.",
+     "목표 기업가치는 2500억 달러(약 332조 원)다.",
+     "목표대로 상장하면 기업가치 기준 중국 본토 증시 최대 기업공개(IPO)가 된다. 홍콩 증시 최대 기록도 넘어설 수 있다."
     ],
     "context": "",
-    "reason": "내년 집을 사려는 사람은 대출 한도와 금리가 달라질 수 있어요",
-    "source": "경향신문",
+    "reason": "중국 AI 기업 몸값이 커지며 미중 AI 경쟁이 증시로 번지고 있어요",
+    "source": "동아일보",
     "relatedSources": [],
-    "link": "https://www.khan.co.kr/article/202612102106005/",
+    "link": "https://www.donga.com/news/Inter/article/all/20261211/135181858/1",
     "image": {
      "kind": "article",
-     "url": "https://img.khan.co.kr/news/2026/12/10/l_2026121101000364300033201.jpg",
-     "outlet": "경향신문",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135181866.1.jpg",
+     "outlet": "동아일보",
      "credit": "",
      "caption": "",
-     "from": "og:image"
-    }
-   },
-   {
-    "id": "a60",
-    "category": "economy",
-    "title": "서울 아파트값 2주 연속 하락, 분당·과천도 내림세",
-    "summary": [
-     "한국부동산원 주간 동향에 따르면 12월 첫째 주 서울 아파트값이 0.05% 내려 2주 연속 하락했다.",
-     "분당과 과천도 하락세로 돌아섰다.",
-     "강남권에서 시작된 하락세가 반도체업계 선호 주거지인 경기 남부로 번질지 주목된다."
-    ],
-    "context": "",
-    "reason": "집값 하락이 수도권으로 번지는지 내 집 마련 판단에 중요해요",
-    "source": "경향신문",
-    "relatedSources": [],
-    "link": "https://www.khan.co.kr/article/202612102026015/",
-    "image": {
-     "kind": "article",
-     "url": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg",
-     "outlet": "경향신문",
-     "credit": "",
-     "caption": "",
-     "from": "og:image"
+     "from": "rss"
     }
    }
   ],
   "politics": [
    {
-    "id": "a144",
+    "id": "a110",
     "category": "politics",
-    "title": "한준호 행안부 장관 후보자 청탁 의혹, 최승호 PD 반박",
+    "title": "한준호 후보자 학력 논란 지속, 대통령 지지율 35%",
     "summary": [
-     "한준호 행정안전부 장관 후보자가 10일 인사청문회에서 뉴스타파 보도 무마 청탁 의혹을 부인했다.",
-     "최승호 PD는 이를 정면으로 반박했다.",
-     "군 이력 과장 등 다른 의혹도 나오면서 국민의힘에 이어 조국혁신당까지 자진 사퇴를 촉구했다."
+     "한준호 행정안전부 장관 후보자의 학력 누락 등 진실성 논란이 인사청문회 이후에도 이어지고 있다.",
+     "국민의힘은 청문보고서 채택을 거부하겠다고 했고, 조국혁신당은 자진 사퇴를 촉구했다.",
+     "한국갤럽 조사에서 대통령 지지율은 35%로 취임 후 가장 낮았다. 한 후보자 임명은 부적합 54%, 적합 17%였다."
     ],
     "context": "",
-    "reason": "범여권까지 사퇴를 요구해 장관 임명 여부가 정국 변수가 됐어요",
-    "source": "경향신문",
-    "relatedSources": [
-     "동아일보"
-    ],
-    "link": "https://www.khan.co.kr/article/202612102148001/",
-    "image": {
-     "kind": "article",
-     "url": "https://img.khan.co.kr/news/2026/12/10/news-p.v1.20261210.1023a1cdca374d7ab02896a73f16bff7_P1.jpeg",
-     "outlet": "경향신문",
-     "credit": "",
-     "caption": "",
-     "from": "og:image"
-    }
-   },
-   {
-    "id": "a133",
-    "category": "politics",
-    "title": "이재명 대통령 지지율 35%, 취임 후 최저",
-    "summary": [
-     "한국갤럽 조사에서 이재명 대통령의 국정 지지율이 일주일 전보다 5%포인트 떨어진 35%로, 취임 후 가장 낮았다.",
-     "부정 평가는 54%로 최고치에 근접했고, 더불어민주당 지지율도 최저로 나타났다.",
-     "한준호 후보자 임명에 대해서는 적합 17%, 부적합 54%였다."
-    ],
-    "context": "",
-    "reason": "민심이 크게 돌아서 정부의 국정 운영 동력이 약해질 수 있어요",
-    "source": "경향신문",
-    "relatedSources": [
-     "동아일보"
-    ],
-    "link": "https://www.khan.co.kr/article/202612111030011/",
-    "image": {
-     "kind": "article",
-     "url": "https://img.khan.co.kr/news/2026/12/11/rcv.PHOTOPOOL.20261210.kpa17968871173987_P1.jpg",
-     "outlet": "경향신문",
-     "credit": "",
-     "caption": "",
-     "from": "og:image"
-    }
-   },
-   {
-    "id": "a120",
-    "category": "politics",
-    "title": "북한 외무성, 한미 핵협의그룹 비핵화 재확인에 반발",
-    "summary": [
-     "북한 외무성이 한미 핵협의그룹(NCG)에서 북한 비핵화 목표가 재확인된 데 반발해 성명을 냈다.",
-     "성명은 한국과 미국을 핵 사용 위협을 가하는 유일한 적대국으로 규정했다.",
-     "핵공격 위협까지 언급했다."
-    ],
-    "context": "",
-    "reason": "북한이 핵공격까지 언급해 한반도 긴장이 높아질 수 있어요",
+    "reason": "대통령 지지율이 취임 후 최저로 떨어져 국정 운영에 부담이 커졌어요",
     "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Politics/article/all/20261211/135181665/2",
+    "relatedSources": [
+     "경향신문"
+    ],
+    "link": "https://www.donga.com/news/Politics/article/all/20261211/135183714/1",
     "image": {
      "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135181662.3.jpg",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135183715.1.jpg",
      "outlet": "동아일보",
      "credit": "",
      "caption": "",
@@ -285,19 +237,20 @@
     }
    },
    {
-    "id": "a90",
+    "id": "a92",
     "category": "politics",
-    "title": "美 하원, 트럼프의 이란전 지속 권한 제한 결의안 통과",
+    "title": "미 하원, 트럼프의 이란전 지속 권한 제한 결의안 통과",
     "summary": [
-     "미국 하원이 도널드 트럼프 대통령의 이란 전쟁 지속 권한을 제한하는 결의안을 통과시켰다. 같은 취지의 22번째 표결이다.",
-     "상원 인준 청문회에서는 여야 의원 모두 불만을 드러냈다.",
-     "전쟁 9개월째인 이란에서는 에너지 절약을 위해 일부 학교가 문을 닫고, 제재와 봉쇄로 의약품이 부족해졌다."
+     "미국 하원이 트럼프 대통령에게 이란과의 전쟁을 끝내거나 의회 승인을 받으라고 요구하는 결의안을 통과시켰다.",
+     "같은 취지의 표결은 이번이 22번째다.",
+     "공화당 의원 4명이 민주당과 함께 찬성했다. 백악관은 미군이 위험해질 수 있다며 반대한다."
     ],
     "context": "",
-    "reason": "9개월째 이란 전쟁의 향방은 유가와 중동 교민 안전에 직결돼요",
+    "reason": "미 의회가 이란 전쟁에 제동을 걸어 중동 정세와 유가가 달라질 수 있어요",
     "source": "New York Times",
     "relatedSources": [
-     "Al Jazeera"
+     "Al Jazeera",
+     "CNBC"
     ],
     "link": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
     "image": {
@@ -310,91 +263,90 @@
     }
    },
    {
-    "id": "a69",
+    "id": "a135",
     "category": "politics",
-    "title": "푸틴 “우크라 동부 점령은 불가피”",
+    "title": "이 대통령 “외국 군대 안 도와줘도 자력방위 충분”",
     "summary": [
-     "블라디미르 푸틴 러시아 대통령이 연례 국민 질의응답 방송에서 우크라이나 동부 점령은 피할 수 없다고 말했다.",
-     "러시아 시민들이 전쟁이 언제 끝나느냐고 물었지만, 푸틴 대통령은 승리할 때까지 싸우겠다고 밝혔다.",
-     "기자회견에서는 러시아의 핵 전력을 언급하며 유럽에 확전 위험을 경고했다."
+     "미국 항공모함 등 전략자산이 한반도 인근에 오지 않는다는 우려가 나왔다.",
+     "이재명 대통령은 엑스(X)에 글을 올려 한국은 충분히 자력방위를 할 수 있다고 밝혔다.",
+     "외국 군대가 도와주지 않을 걱정은 하지 않아도 된다고 했다. 청와대 국가안보실 차장의 관련 발언 기사를 함께 공유했다."
     ],
     "context": "",
-    "reason": "푸틴이 끝까지 싸우겠다고 해 우크라이나 종전 기대가 멀어졌어요",
-    "source": "BBC",
+    "reason": "미 전략자산 공백 우려에 대통령이 직접 답해 한미 안보가 쟁점이 됐어요",
+    "source": "경향신문",
     "relatedSources": [
-     "New York Times"
+     "동아일보"
     ],
-    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+    "link": "https://www.khan.co.kr/article/202612111437001/",
     "image": {
      "kind": "article",
-     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg",
-     "outlet": "BBC",
+     "url": "https://img.khan.co.kr/news/2026/12/11/rcv.YNA.20261211.PYH2026121109070001300_P1.jpg",
+     "outlet": "경향신문",
      "credit": "",
      "caption": "",
+     "from": "og:image"
+    }
+   },
+   {
+    "id": "a134",
+    "category": "politics",
+    "title": "강금실 국정원장 후보자 “취임하면 방미부터 추진”",
+    "summary": [
+     "강금실 국가정보원장 후보자가 인사청문회에서 취임하면 방미부터 추진해 한미 정보협력을 강화하겠다고 밝혔다.",
+     "야당의 안보관 공세에는 국가보안법 폐지를 말한 적이 없다고 답했다.",
+     "북미 정상회담 가능성이 있다고 봤고, 한반도 비핵화는 포기할 수 없는 목표라고 말했다."
+    ],
+    "context": "",
+    "reason": "새 국정원장의 대북·대미 방향이 한반도 안보 정책에 영향을 줘요",
+    "source": "경향신문",
+    "relatedSources": [
+     "동아일보"
+    ],
+    "link": "https://www.khan.co.kr/article/202612111447001/",
+    "image": {
+     "kind": "article",
+     "url": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20261211.994051b5c9464d8c972f18aaf6e3bd1c_P1.jpeg",
+     "outlet": "경향신문",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
+   },
+   {
+    "id": "a74",
+    "category": "politics",
+    "title": "푸틴, 핵 전력 과시하며 유럽에 확전 위험 경고",
+    "summary": [
+     "블라디미르 푸틴 러시아 대통령이 연례 기자회견에서 러시아의 핵 전력을 내세웠다.",
+     "우크라이나를 지원하는 유럽 국가들에는 전쟁이 확대될 위험이 있다고 경고했다."
+    ],
+    "context": "",
+    "reason": "푸틴의 핵 위협으로 우크라이나 전쟁이 유럽으로 번질 긴장이 커졌어요",
+    "source": "New York Times",
+    "relatedSources": [],
+    "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+    "image": {
+     "kind": "article",
+     "url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg",
+     "outlet": "뉴욕타임스",
+     "credit": "Ramil Sitdikov/Reuters",
+     "caption": "President Vladimir V. Putin of Russia at his annual news con…",
      "from": "rss"
     }
    }
   ],
   "sports": [
    {
-    "id": "a177",
+    "id": "a180",
     "category": "sports",
-    "title": "안세영, 월드투어 파이널스 2연승으로 조 1위",
+    "title": "프로야구 FA 9명 계약 총액 790억 원, 역대급 스토브리그",
     "summary": [
-     "안세영이 BWF 월드투어 파이널스 B조 2차전에서 일본의 미야자키 도모카를 2-1로 역전승했다. 세트 점수는 16-21, 21-19, 21-3이다.",
-     "2연승으로 조 1위를 지켜 준결승 진출이 유력해졌다.",
-     "단식 사상 첫 한 시즌 12승과 최다 연승 기록에도 다가섰다."
-    ],
-    "context": "",
-    "reason": "안세영이 단식 사상 첫 한 시즌 12승 기록에 다가서고 있어요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Sports/article/all/20261211/135180750/2",
-    "image": {
-     "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135178639.4.jpg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a148",
-    "category": "sports",
-    "title": "퓨리, 계체에서 조슈아와 악수 거부…체중 17파운드 더 나가",
-    "summary": [
-     "타이슨 퓨리가 계체 행사에서 앤서니 조슈아보다 17파운드 무거운 몸무게로 올라섰다.",
-     "퓨리는 조슈아와의 악수도 거부했다. 두 영국 헤비급 복서의 대결이 임박한 가운데서다.",
-     "보도는 이 경기를 한 세대에 한 번 나올 영국 복싱 최대 빅매치이자 새 시대의 시작이 될 수 있다고 전했다."
-    ],
-    "context": "",
-    "reason": "세계가 기다린 헤비급 빅매치가 곧 열려 주말 화제가 될 거예요",
-    "source": "BBC Sport",
-    "relatedSources": [
-     "ESPN"
-    ],
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo",
-    "image": {
-     "kind": "article",
-     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e44f/live/87a414f0-f4c8-11f1-9328-4b2948afd13d.jpg",
-     "outlet": "BBC 스포츠",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a176",
-    "category": "sports",
-    "title": "프로야구 FA 9명 계약 총액 790억 원, 1000억 돌파 눈앞",
-    "summary": [
-     "구자욱이 삼성을 떠나 SSG와 8년 총액 308억 원에 계약했다. 역대 최고액이다.",
+     "구자욱이 삼성을 떠나 SSG와 8년 총액 308억 원에 계약했다. 역대 최고 금액이다.",
      "10일 현재 FA 22명 중 9명이 행선지를 정했고, 계약 총액은 이미 790억 원이다.",
-     "남은 13명의 결과에 따라 사상 첫 1000억 원 돌파도 가능해 보인다."
+     "남은 13명이 평균 16억 원 남짓에 계약하면 사상 처음으로 총액 1000억 원을 넘는다."
     ],
     "context": "",
-    "reason": "구자욱의 역대 최고액 이적으로 내년 프로야구 판도가 바뀌어요",
+    "reason": "구자욱의 역대 최고 계약으로 내년 프로야구 판도가 크게 바뀌어요",
     "source": "동아일보",
     "relatedSources": [],
     "link": "https://www.donga.com/news/Sports/article/all/20261211/135180753/2",
@@ -408,16 +360,16 @@
     }
    },
    {
-    "id": "a175",
+    "id": "a179",
     "category": "sports",
-    "title": "벤투 전 대표팀 감독, K리그1 전북 새 사령탑 선임",
+    "title": "벤투 전 대표팀 감독, K리그1 전북 새 사령탑에",
     "summary": [
-     "2022 카타르 월드컵에서 한국의 16강을 이끈 파울루 벤투 감독이 K리그1 전북의 제11대 사령탑에 선임됐다.",
+     "2022 카타르 월드컵에서 한국을 16강으로 이끈 파울루 벤투 감독이 K리그1 전북의 제11대 사령탑에 선임됐다.",
      "계약 기간은 2028년까지 2년이다.",
-     "대표팀 시절 함께한 포르투갈 출신 코치진도 합류한다."
+     "포르투갈 출신 코치 4명도 함께 합류한다."
     ],
     "context": "",
-    "reason": "월드컵 16강을 이끈 벤투가 K리그로 돌아와 관심이 커요",
+    "reason": "월드컵 16강 사령탑이 K리그로 돌아와 축구 팬의 관심이 쏠려요",
     "source": "동아일보",
     "relatedSources": [],
     "link": "https://www.donga.com/news/Sports/article/all/20261211/135180748/2",
@@ -431,44 +383,116 @@
     }
    },
    {
-    "id": "a149",
+    "id": "a171",
     "category": "sports",
-    "title": "전 UFC 선수·코치 3명, 승부 조작 혐의로 기소",
+    "title": "양현준 유로파리그 3호 골, 셀틱 3-2 역전승",
     "summary": [
-     "전 UFC 선수 겸 코치 제임스 크라우스와 선수 대릭 미너, 제프 몰리나가 미국 연방법원에서 기소됐다.",
-     "혐의는 경기 결과를 조작한 것이다."
+     "양현준이 유로파리그 리그 페이즈 6차전 오모니아전에서 골을 넣어 셀틱의 3-2 역전승을 이끌었다.",
+     "시즌 3호 골이다. 셀틱은 3연패 뒤 3연승을 달렸다.",
+     "3승 3패(승점 9)로 36개 팀 중 19위가 됐다. 상위 8위까지 주어지는 16강 직행권을 노린다."
     ],
     "context": "",
-    "reason": "승부 조작이 연방 기소로 이어져 격투기 신뢰에 타격이 커요",
-    "source": "BBC Sport",
-    "relatedSources": [],
-    "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o",
+    "reason": "한국 선수가 유럽 무대에서 팀 역전승을 이끈 반가운 소식이에요",
+    "source": "동아일보",
+    "relatedSources": [
+     "BBC Sport"
+    ],
+    "link": "https://www.donga.com/news/Sports/article/all/20261211/135182777/1",
     "image": {
      "kind": "article",
-     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cbe7/live/ad98dbc0-f4da-11f1-9690-a19d81317bb9.jpg",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135182811.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a148",
+    "category": "sports",
+    "title": "퓨리, 계체에서 조슈아와 악수 거부",
+    "summary": [
+     "타이슨 퓨리가 앤서니 조슈아와의 헤비급 경기를 앞둔 계체에서 악수를 거부했다.",
+     "두 선수 모두 영국인으로, 오래 기다려온 맞대결이다.",
+     "퓨리는 상대보다 17파운드 무거운 체중으로 계체를 마쳤다. 이번 경기는 한 세대 만의 영국 복싱 최대 경기로 불린다."
+    ],
+    "context": "",
+    "reason": "세계 복싱 팬이 오래 기다려온 헤비급 빅매치가 곧 열려요",
+    "source": "BBC Sport",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo",
+    "image": {
+     "kind": "article",
+     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e44f/live/87a414f0-f4c8-11f1-9328-4b2948afd13d.jpg",
      "outlet": "BBC 스포츠",
      "credit": "",
      "caption": "",
      "from": "rss"
     }
+   },
+   {
+    "id": "a158",
+    "category": "sports",
+    "title": "NBA 네츠, 펠리컨스에서 머피·풀 영입 추진",
+    "summary": [
+     "ESPN이 소식통을 인용해 NBA 브루클린 네츠가 뉴올리언스 펠리컨스에서 트레이 머피 3세와 조던 풀을 영입한다고 전했다.",
+     "네츠는 마이클 포터 주니어, 테런스 만과 1라운드 지명권 2장, 2라운드 지명권 2장을 내준다.",
+     "트레이드 마감일인 2월 11일을 앞두고 나온 거래다."
+    ],
+    "context": "",
+    "reason": "지명권 4장이 오가는 대형 트레이드로 NBA 시즌 판도가 흔들려요",
+    "source": "ESPN",
+    "relatedSources": [],
+    "link": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+    "image": {
+     "kind": "article",
+     "url": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758559_1296x729_16%2D9.jpg",
+     "outlet": "ESPN",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
    }
   ],
   "incidents": [
    {
-    "id": "a45",
+    "id": "a223",
+    "category": "incidents",
+    "title": "무알코올 표시 제품 4종에서 알코올 검출",
+    "summary": [
+     "식품의약품안전처가 비알코올·무알코올 표시 제품 75종을 점검했다.",
+     "무알코올로 표시된 4개 제품에서 알코올이 검출됐다.",
+     "알코올이 든 제품을 알코올 제로나 프리로 광고한 부당광고도 114건 적발됐다."
+    ],
+    "context": "",
+    "reason": "운전 전이나 임신 중 무알코올 음료를 마신다면 꼭 확인해야 해요",
+    "source": "경향신문",
+    "relatedSources": [
+     "동아일보"
+    ],
+    "link": "https://www.khan.co.kr/article/202612111231001/",
+    "image": {
+     "kind": "article",
+     "url": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20261211.a83467acd497450eacaf637a731b5020_P1.jpg",
+     "outlet": "경향신문",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
+   },
+   {
+    "id": "a131",
     "category": "incidents",
     "title": "싱가포르 창이공항, 170만 명 여권 정보 유출",
     "summary": [
-     "싱가포르 창이공항에서 항공편 예약 과정에 수집된 약 170만 명의 여권 정보 등 개인정보가 유출됐다.",
-     "6일 클라우드 환경에 대한 무단 접근이 감지됐다. 신용카드와 은행 정보는 유출되지 않았다.",
-     "공항은 피싱 전화와 이메일을 조심하라고 안내했다."
+     "싱가포르 창이공항이 항공편 예약 과정에서 모은 여권 정보 등 약 170만 명의 개인정보가 유출됐다고 밝혔다.",
+     "6일 감지된 이번 사고는 공항 지원 시스템을 운영하는 클라우드 환경에 무단 접근이 있었던 것이다.",
+     "신용카드와 은행 정보는 유출되지 않았다고 한다."
     ],
     "context": "",
-    "reason": "창이공항을 이용한 한국인도 피싱 연락을 조심해야 해요",
+    "reason": "창이공항을 이용한 한국 여행객도 여권 정보 유출을 확인해 봐야 해요",
     "source": "동아일보",
-    "relatedSources": [
-     "BBC"
-    ],
+    "relatedSources": [],
     "link": "https://www.donga.com/news/Inter/article/all/20261211/135182280/1",
     "image": {
      "kind": "article",
@@ -480,62 +504,16 @@
     }
    },
    {
-    "id": "a228",
-    "category": "incidents",
-    "title": "국회 정문 앞 차량 화재, 50대 남성 분신 추정",
-    "summary": [
-     "10일 낮 서울 여의도 국회 정문 앞에서 분신으로 추정되는 차량 화재가 나 50대 남성이 크게 다쳤다.",
-     "이 남성은 여당의 대법원장 탄핵 추진에 반대해 온 것으로 확인됐다.",
-     "차 안에서는 태극기와 시위용품이 발견됐다."
-    ],
-    "context": "",
-    "reason": "탄핵 정국의 갈등이 극단적 행동으로 번져 우려가 커지고 있어요",
-    "source": "경향신문",
-    "relatedSources": [],
-    "link": "https://www.khan.co.kr/article/202612102114005/",
-    "image": {
-     "kind": "article",
-     "url": "https://img.khan.co.kr/news/2026/12/10/l_2026121101000368900033581.jpg",
-     "outlet": "경향신문",
-     "credit": "",
-     "caption": "",
-     "from": "og:image"
-    }
-   },
-   {
-    "id": "a221",
-    "category": "incidents",
-    "title": "주사액에 락스·세제 섞은 30대 방사선사 구속",
-    "summary": [
-     "서울 강서구의 한 의원에서 환자에게 투여할 주사액에 락스와 주방세제를 섞은 30대 방사선사가 구속됐다.",
-     "혐의는 특수상해 등이다.",
-     "법원은 영장실질심사 뒤 도주 우려가 있다고 판단했다."
-    ],
-    "context": "",
-    "reason": "동네 의원 주사가 위험해질 수 있어 의료 안전 관리가 문제예요",
-    "source": "경향신문",
-    "relatedSources": [],
-    "link": "https://www.khan.co.kr/article/202612110750001/",
-    "image": {
-     "kind": "article",
-     "url": "https://img.khan.co.kr/news/2026/12/11/rcv.YNA.20261210.PYH2026121006990001301_P1.jpg",
-     "outlet": "경향신문",
-     "credit": "",
-     "caption": "",
-     "from": "og:image"
-    }
-   },
-   {
-    "id": "a32",
+    "id": "a33",
     "category": "incidents",
     "title": "인도 니파 바이러스 확산, 5명 사망·700명 격리",
     "summary": [
      "인도에서 니파 바이러스가 퍼져 5명이 숨졌다.",
-     "격리된 사람은 700명에 가깝다.",
-     "CNBC는 니파가 자연에 존재하는 가장 위험한 병원체로 꼽히는 이유를 설명했다."
+     "700명 가까운 사람이 격리됐다.",
+     "CNBC는 니파 바이러스를 자연계에서 도는 가장 위험한 병원체 중 하나라고 설명했다."
     ],
     "context": "",
-    "reason": "치명적인 감염병이라 인도 여행·출장 전 꼭 알아둬야 해요",
+    "reason": "치명적인 감염병이라 인도 여행·출장 계획이 있다면 주의해야 해요",
     "source": "CNBC",
     "relatedSources": [],
     "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
@@ -549,37 +527,60 @@
     }
    },
    {
-    "id": "a16",
+    "id": "a207",
     "category": "incidents",
-    "title": "美 주정부 실업급여 시스템 사이버 공격 피해",
+    "title": "부산 여고에 가발 쓴 10대 남성 침입, 5시간 만에 발각",
     "summary": [
-     "미국 주정부들의 실업급여 시스템이 사이버 공격을 받았다.",
-     "목요일에도 일부 주에서는 시스템 장애가 이어졌다.",
-     "연방정부가 조사에 착수했다."
+     "부산의 한 여자고등학교에 가발을 쓰고 학교 생활복을 입은 10대 남성이 7일 낮 침입했다.",
+     "약 5시간 뒤 여자화장실에서 학생에게 발각됐다. 당시 배움터지킴이가 근무 중이었지만 알아채지 못했다.",
+     "경찰은 건조물침입 혐의로 입건해 조사하고 있다."
     ],
     "context": "",
-    "reason": "공공 복지 시스템도 해킹에 멈출 수 있다는 경고예요",
-    "source": "New York Times",
+    "reason": "지킴이가 있어도 5시간 동안 몰랐던 학교 보안 허점이 드러났어요",
+    "source": "동아일보",
     "relatedSources": [],
-    "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "link": "https://www.donga.com/news/Society/article/all/20261211/135184257/2",
     "image": {
      "kind": "article",
-     "url": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-unemployment-outtage-pfhj/10dc-unemployment-outtage-pfhj-mediumSquareAt3X.jpg",
-     "outlet": "뉴욕타임스",
-     "credit": "Demetrius Freeman for The New York Times",
-     "caption": "A cyberattack appeared to take down unemployment benefits sy…",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135184256.3.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
      "from": "rss"
+    }
+   },
+   {
+    "id": "a222",
+    "category": "incidents",
+    "title": "대장동 금품 수수 전직 언론사 간부 실형, 법정구속",
+    "summary": [
+     "서울중앙지법이 대장동 개발에 유리한 보도를 해주고 금품을 받은 전직 언론사 간부들에게 실형을 선고했다.",
+     "청탁금지법 위반 등이 적용됐고, 이들은 법정구속됐다.",
+     "돈을 건넨 김만배 씨에게는 징역 3년이 선고됐다."
+    ],
+    "context": "",
+    "reason": "돈을 받고 기사를 쓴 언론인에게 실형이 나와 언론 신뢰 문제가 다시 불거졌어요",
+    "source": "경향신문",
+    "relatedSources": [],
+    "link": "https://www.khan.co.kr/article/202612111336001/",
+    "image": {
+     "kind": "article",
+     "url": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20261211.4fecee1ffd7c4a60b3272669eed2f8e9_P1.jpeg",
+     "outlet": "경향신문",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
     }
    }
   ]
  },
  "sources": [
   "BBC",
-  "BBC Sport",
   "New York Times",
   "CNBC",
-  "ESPN",
   "Al Jazeera",
+  "BBC Sport",
+  "ESPN",
   "동아일보",
   "경향신문"
  ]

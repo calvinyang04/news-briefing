@@ -1,0 +1,412 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T22:52:00+09:00",
+ "lead": "대법원장 탄핵소추 뒤 번진 반대 시국선언과 이재명 대통령의 부동산 불법 투기 전수조사 선언이 국내의 큰 흐름이에요. 해외에선 호르무즈 해협 유조선 피격 주장과 미국 증시 급락이 에너지·금융 시장을 흔들고 있어요.",
+ "top3": [
+  {
+   "id": "a131",
+   "rank": 1,
+   "category": "politics",
+   "title": "대법원장 탄핵 역풍…전국 대학·고교 시국선언",
+   "summary": [
+    "조희대 대법원장 탄핵소추안이 국회를 통과한 뒤 전국 100곳 넘는 대학과 고교에서 반대 시국선언이 이어졌다.",
+    "여당은 당혹해하며 여론전에 나섰다. 국민의힘은 기자회견, 서명운동, 오세훈 서울시장의 1인 시위로 헌법재판소의 신속한 기각을 촉구했다.",
+    "헌재는 14일 사상 첫 대법원장 탄핵심판을 위한 재판관회의를 연다. 심리 속도가 최대 관건이다."
+   ],
+   "context": "",
+   "reason": "사상 첫 대법원장 탄핵심판이 내일 시작돼 사법부 운명이 걸렸어요",
+   "source": "경향신문",
+   "relatedSources": [
+    "동아일보"
+   ],
+   "link": "https://www.khan.co.kr/article/202612132114025/",
+   "image": null
+  },
+  {
+   "id": "a35",
+   "rank": 2,
+   "category": "economy",
+   "title": "이 대통령 \"부동산 불법 투기 전수조사\"",
+   "summary": [
+    "이재명 대통령이 SNS에 불법 부동산 투기에 세무조사, 형사처벌, 전수조사, 고액 과징금을 예외 없이 적용하겠다고 밝혔다.",
+    "전담 기구를 설치하고, 그 전이라도 전담팀을 꾸리겠다고 했다. 부동산감독원 설립이 다시 추진될 것이라는 전망이 나온다.",
+    "다른 글에서는 서울 주요 지역 종부세가 내년부터 줄 것이라며 집값을 잡는 게 아니라 왜곡을 바로잡는 것이라고 설명했다."
+   ],
+   "context": "",
+   "reason": "투기 단속과 종부세 변화가 집을 사고팔 계획에 바로 영향을 줘요",
+   "source": "동아일보",
+   "relatedSources": [],
+   "link": "https://www.donga.com/news/Politics/article/all/20261213/135191989/1",
+   "image": null
+  },
+  {
+   "id": "a26",
+   "rank": 3,
+   "category": "economy",
+   "title": "이란 \"호르무즈 해협서 유조선 3척 기뢰 피격\"",
+   "summary": [
+    "이란 혁명수비대 해군은 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혀 불이 났다고 밝혔다.",
+    "미군이 이 핵심 해상로에서 유조선을 호위하던 중에 벌어진 일이라고 주장했다.",
+    "원유 공급과 에너지 가격에 대한 우려가 다시 커지고 있다."
+   ],
+   "context": "",
+   "reason": "한국 원유 상당량이 지나는 길이라 기름값이 다시 흔들릴 수 있어요(이란 측 주장)",
+   "source": "CNBC",
+   "relatedSources": [],
+   "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "image": null
+  }
+ ],
+ "categories": {
+  "economy": [
+   {
+    "id": "a28",
+    "category": "economy",
+    "title": "미국 증시 급락, 헤지펀드 동시 매도 지목",
+    "summary": [
+     "미국 증시에서 대규모 매도가 이어지며 변동성이 커졌다.",
+     "분석가들은 헤지펀드의 대규모 동시 매매를 변동의 한 요인으로 꼽았다.",
+     "CNBC는 AI 투자 자금 조달 우려와 미국 연방준비제도(연준)의 매파적 기조가 하락과 맞물렸다고 전했다. 한 전략가는 성장 우려로 연준이 딜레마에 빠질 수 있다고 경고했다."
+    ],
+    "context": "",
+    "reason": "미국 증시 흔들림은 국내 증시와 해외주식 계좌에 곧바로 번져요",
+    "source": "CNBC",
+    "relatedSources": [],
+    "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+    "image": null
+   },
+   {
+    "id": "a41",
+    "category": "economy",
+    "title": "국제유가 4개월 만에 최저, 중동 긴장 완화 기대",
+    "summary": [
+     "네타냐후 전 이스라엘 총리가 물러나 중동 긴장이 풀릴 것이라는 기대가 커지며 국제유가가 4개월 만에 가장 낮아졌다.",
+     "11일 북해산 브렌트유 선물은 6.0% 떨어진 배럴당 84.77달러로 마감했다.",
+     "이스라엘 정권 교체를 계기로 새해 유가와 물가 상승세가 꺾일 수 있다는 전망도 나온다."
+    ],
+    "context": "",
+    "reason": "유가가 내려가면 기름값과 새해 물가 부담이 줄 수 있어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1",
+    "image": null
+   },
+   {
+    "id": "a39",
+    "category": "economy",
+    "title": "3분기 소매판매 감소 전환, 국산차 부진 탓",
+    "summary": [
+     "한국경영자총협회 분석에서 상반기 회복세였던 소매판매가 3분기에 감소로 돌아섰다.",
+     "물가 상승분을 뺀 불변지수가 전년 동기보다 0.6% 줄었다.",
+     "국산 승용차 판매 부진이 주된 원인이다. 경향신문은 국산차가 20% 가까이 줄고 수입차는 늘었다고 전했다."
+    ],
+    "context": "",
+    "reason": "내수 회복이 다시 꺾였다는 신호라 경기 흐름을 가늠할 수 있어요",
+    "source": "동아일보",
+    "relatedSources": [
+     "경향신문"
+    ],
+    "link": "https://www.donga.com/news/Economy/article/all/20261213/135190327/1",
+    "image": null
+   },
+   {
+    "id": "a24",
+    "category": "economy",
+    "title": "트럼프, G20서 베트남 무역협정 서명 전망",
+    "summary": [
+     "도널드 트럼프 미국 대통령이 월요일 플로리다 G20 정상회의에서 베트남과 무역협정에 서명할 것으로 보인다.",
+     "회의 기간 중 시진핑 중국 국가주석과도 만날 것으로 예상된다.",
+     "이번 회의는 아시아를 겨냥한 미국의 관세·무역 정책에서 중요한 계기가 될 전망이다."
+    ],
+    "context": "",
+    "reason": "베트남에 공장을 둔 한국 기업과 미중 관세 흐름에 직결돼요",
+    "source": "CNBC",
+    "relatedSources": [],
+    "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+    "image": null
+   },
+   {
+    "id": "a76",
+    "category": "economy",
+    "title": "캐나다와 인도, 자유무역협정 체결",
+    "summary": [
+     "캐나다와 인도가 자유무역협정(FTA)을 마무리했다고 밝혔다.",
+     "마크 카니 캐나다 총리는 이번 협정을 역사적이라고 평가했다.",
+     "양국 교역의 약 95%에서 관세를 낮추거나 없앤다. 두 나라는 교역 상대를 다변화하려 하고 있다."
+    ],
+    "context": "",
+    "reason": "미국 관세를 피해 교역처를 넓히는 흐름이 커지고 있음을 보여줘요",
+    "source": "New York Times",
+    "relatedSources": [
+     "BBC",
+     "Al Jazeera"
+    ],
+    "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+    "image": null
+   }
+  ],
+  "politics": [
+   {
+    "id": "a132",
+    "category": "politics",
+    "title": "이 대통령, 한준호 행안부 장관 임명 강행 기류",
+    "summary": [
+     "학력·경력 부풀리기 의혹이 나온 한준호 행정안전부 장관 후보자의 임명을 이재명 대통령이 강행할 기류다.",
+     "이 대통령은 허위사실에 기초한 선동을 엄벌해야 한다는 글을 올렸다. 한 후보자도 허위사실 유포에 책임을 묻겠다며 자진 사퇴를 거부하는 듯한 입장을 냈다.",
+     "정부 출범 이후 최저 지지율 속에 여권 내부에서도 사퇴 압박이 커지고 있다. 14일 청문보고서 채택 여부가 주목된다."
+    ],
+    "context": "",
+    "reason": "최저 지지율 속 인사 강행이라 오늘 청문보고서 결과가 정국을 가를 수 있어요",
+    "source": "경향신문",
+    "relatedSources": [
+     "동아일보"
+    ],
+    "link": "https://www.khan.co.kr/article/202612132114015/",
+    "image": null
+   },
+   {
+    "id": "a138",
+    "category": "politics",
+    "title": "이 대통령, G20 참석차 미국·페루 순방 출발",
+    "summary": [
+     "이재명 대통령이 6박 7일 일정으로 미국 마이애미 G20 정상회의와 페루 공식 방문길에 올랐다.",
+     "G20을 계기로 도널드 트럼프 미국 대통령과 한미 정상회담이 열릴지, 핵추진잠수함과 전시작전통제권 전환 논의에 속도가 붙을지가 관심사다.",
+     "페루에서는 후지모리 대통령과 핵심광물 공급망, 방위산업 협력을 논의한다."
+    ],
+    "context": "",
+    "reason": "한미 정상회담이 열리면 핵잠수함·전작권 논의가 빨라질 수 있어요",
+    "source": "경향신문",
+    "relatedSources": [],
+    "link": "https://www.khan.co.kr/article/202612132042005/",
+    "image": null
+   },
+   {
+    "id": "a121",
+    "category": "politics",
+    "title": "러시아 두 차례 휴전 동의, 12월 성탄 휴전은 이견",
+    "summary": [
+     "트럼프 미국 대통령은 푸틴 러시아 대통령과 통화한 뒤 러시아가 두 차례 휴전에 동의했다고 밝혔다.",
+     "기간은 이달 31일부터 내년 1월 2일, 그리고 1월 6~8일이다.",
+     "다만 우크라이나와 서방이 쓰는 12월 24~26일 성탄 휴전은 양국 입장이 엇갈려 분쟁의 불씨가 남았다는 지적이 나온다."
+    ],
+    "context": "러시아는 1월 7일을 성탄절로 지낸다.",
+    "reason": "우크라이나 전쟁이 연말 휴전으로 처음 멈출 수 있는 새 전개예요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Inter/article/all/20261213/135190349/1",
+    "image": null
+   },
+   {
+    "id": "a71",
+    "category": "politics",
+    "title": "이스라엘 새 총리 업무 시작, 네타냐후 측 시위",
+    "summary": [
+     "가디 아이젠코트 이스라엘 새 총리가 분열을 치유하겠다며 업무를 시작했다.",
+     "벤야민 네타냐후 전 총리의 호소에 수천 명이 새 정부에 반대하는 시위에 나섰고, 텔아비브에서 경찰과 충돌했다. 정부를 지지하는 수천 명의 집회도 열렸다.",
+     "네타냐후는 계속 싸우겠다고 밝혔다. 분석가들은 이번이 그의 마지막 정치적 싸움일 수 있다고 본다."
+    ],
+    "context": "",
+    "reason": "이스라엘 정권 교체가 안착하느냐에 중동 정세와 유가가 달려 있어요",
+    "source": "New York Times",
+    "relatedSources": [],
+    "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+    "image": null
+   },
+   {
+    "id": "a128",
+    "category": "politics",
+    "title": "일본, 5년간 방위비 66조 엔 지출…54% 증액",
+    "summary": [
+     "일본 정부가 2027~2031 회계연도 5년간 방위비로 66조 3000억 엔(동아일보 환산 약 548조 원)을 쓰기로 했다.",
+     "직전 5년(43조 엔)보다 약 54% 늘어난 규모다.",
+     "북한·중국·러시아 위협에 맞선 다카이치 총리의 방위력 강화 기조가 한층 빨라질 것으로 보인다."
+    ],
+    "context": "",
+    "reason": "이웃 일본의 대폭 군비 증강은 동북아 안보 지형과 한국에 직결돼요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Inter/article/all/20261213/135190101/1",
+    "image": null
+   }
+  ],
+  "sports": [
+   {
+    "id": "a120",
+    "category": "sports",
+    "title": "서승재·김원호, 월드투어 파이널스 남자복식 2연패",
+    "summary": [
+     "서승재-김원호 조가 중국 항저우 BWF 월드투어 파이널스 남자 복식 결승에서 중국의 천보양-류이 조를 2-0(21-17, 21-8)으로 꺾었다.",
+     "이 대회 2연패를 달성했다.",
+     "서승재는 한국 남자 선수 중 처음으로 이 대회에서 세 번째 우승을 차지했다."
+    ],
+    "context": "",
+    "reason": "한국 남자 선수 최초 기록이 나온 배드민턴 쾌거예요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Inter/article/all/20261213/135190925/1",
+    "image": null
+   },
+   {
+    "id": "a167",
+    "category": "sports",
+    "title": "광주, 승강 PO서 이랜드 꺾고 K리그1 잔류",
+    "summary": [
+     "K리그1 최하위 광주가 승강 플레이오프 2차전에서 K리그2 서울 이랜드를 2-1로 꺾었다.",
+     "1·2차전 합계 3-2로 1부 잔류에 성공했다.",
+     "이랜드는 창단 첫 1부 승격이 좌절됐다. 결승골은 지난여름까지 이랜드에서 뛴 아이데일이 넣었다."
+    ],
+    "context": "",
+    "reason": "K리그 시즌 마지막 승강 싸움의 결말이 났어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261213/135190035/1",
+    "image": null
+   },
+   {
+    "id": "a151",
+    "category": "sports",
+    "title": "맨시티, 첼시와 3-3 무승부",
+    "summary": [
+     "맨체스터 시티와 첼시가 잉글랜드 프리미어리그 경기에서 3-3으로 비겼다.",
+     "경기 종료 6분 전 첼시 리바이 콜윌의 자책골이 나와 맨시티가 승점 1점을 얻었다.",
+     "BBC는 101분간 이어진 이 경기가 엔초 마레스카 감독 체제 맨시티의 혼란스러운 시즌을 보여준다고 분석했다."
+    ],
+    "context": "",
+    "reason": "프리미어리그 강팀 맞대결이 6골 난타전으로 끝났어요",
+    "source": "BBC Sport",
+    "relatedSources": [],
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo",
+    "image": null
+   },
+   {
+    "id": "a168",
+    "category": "sports",
+    "title": "엄지성 시즌 5호골, 스완지 찰턴과 1-1",
+    "summary": [
+     "축구 대표팀 공격수 엄지성이 잉글랜드 챔피언십 찰턴전에서 시즌 5호골을 터뜨렸다.",
+     "이 골로 스완지시티가 1-1 무승부를 거뒀다.",
+     "스완지는 10승 4무 7패(승점 34)로 리그 6위를 지켰다."
+    ],
+    "context": "",
+    "reason": "대표팀 공격수가 잉글랜드에서 꾸준히 골을 쌓고 있어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261213/135189426/1",
+    "image": null
+   },
+   {
+    "id": "a150",
+    "category": "sports",
+    "title": "UFC 로페스, 58초 KO로 BMF 타이틀 획득",
+    "summary": [
+     "디에고 로페스가 라스베이거스 UFC 335에서 라이트급 챔피언 찰스 올리베이라를 58초 만에 KO로 눕혔다.",
+     "이 승리로 BMF 타이틀을 차지했다.",
+     "최근 페더급에서 체급을 올린 로페스에게는 커리어 최고의 경기였다."
+    ],
+    "context": "",
+    "reason": "현역 챔피언을 1분도 안 돼 쓰러뜨린 이변이에요",
+    "source": "BBC Sport",
+    "relatedSources": [
+     "Al Jazeera"
+    ],
+    "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo",
+    "image": null
+   }
+  ],
+  "incidents": [
+   {
+    "id": "a98",
+    "category": "incidents",
+    "title": "세르비아 폭발물 공장 폭발, 사망 13명으로 늘어",
+    "summary": [
+     "세르비아 수도 베오그라드 인근 폭발물 공장에서 난 폭발로 숨진 사람이 13명으로 늘었고, 부상자는 1700명이 넘는다.",
+     "세르비아는 사흘간 애도 기간에 들어갔다.",
+     "원인은 아직 불분명하고 당국은 사보타주(고의 파괴) 가능성을 배제하지 않았다. 반경 수 킬로미터 주민은 아직 귀가하지 못했다."
+    ],
+    "context": "",
+    "reason": "부상자 1700명이 넘는 대형 참사이고 고의 파괴 가능성도 열려 있어요",
+    "source": "Al Jazeera",
+    "relatedSources": [
+     "BBC",
+     "New York Times"
+    ],
+    "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+    "image": null
+   },
+   {
+    "id": "a200",
+    "category": "incidents",
+    "title": "서울 고교에 쇠막대 든 20대 졸업생 침입",
+    "summary": [
+     "서울 양천구의 한 고등학교에 20대 졸업생이 등교 시간에 쇠막대를 들고 들어갔다.",
+     "경찰은 스토킹처벌법 위반 혐의로 구속영장을 신청했다. 이 남성은 두 달 동안 세 차례 학교를 찾았다.",
+     "정부가 학교 안전 대책을 발표한 지 나흘 만에 또 외부인이 건물 안까지 들어간 사건이다."
+    ],
+    "context": "",
+    "reason": "안전 대책 나흘 만에 또 뚫려 학부모라면 꼭 알아야 해요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Society/article/all/20261213/135190770/1",
+    "image": null
+   },
+   {
+    "id": "a217",
+    "category": "incidents",
+    "title": "약수역 인도 돌진 사고 60대 운전자 구속",
+    "summary": [
+     "서울 중구 약수역사거리에서 급가속으로 보행자 3명을 치어 2명을 숨지게 한 60대 운전자가 구속됐다.",
+     "운전자는 급발진을 주장하다 이를 번복한 것으로 알려졌다."
+    ],
+    "context": "",
+    "reason": "도심 인도 돌진 사고로 보행자 안전과 급발진 논란이 다시 불거졌어요",
+    "source": "경향신문",
+    "relatedSources": [],
+    "link": "https://www.khan.co.kr/article/202612132038035/",
+    "image": null
+   },
+   {
+    "id": "a70",
+    "category": "incidents",
+    "title": "미국 밀워키 모스크 공격, 1명 사망",
+    "summary": [
+     "미국 밀워키의 한 모스크(이슬람 사원)에서 벌어진 공격으로 1명이 숨졌다. 무슬림 공동체를 겨냥한 공격으로 알려졌다.",
+     "나치 문양이 새겨진 방탄복을 입은 19세 용의자는 무장한 자원 경비원의 총에 맞아 숨졌다.",
+     "무슬림 지도자들은 이슬람 혐오에 대한 대응과 예배 장소 보호 방식의 재검토를 촉구하고 있다."
+    ],
+    "context": "",
+    "reason": "미국에서 혐오 범죄가 이어져 종교시설 안전이 다시 문제가 됐어요",
+    "source": "BBC",
+    "relatedSources": [
+     "New York Times"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+    "image": null
+   },
+   {
+    "id": "a209",
+    "category": "incidents",
+    "title": "김만배 돈거래 전직 언론인 2명, 1심서 법정구속",
+    "summary": [
+     "대장동 사업에 유리한 기사를 써주고 김만배 씨에게서 금품을 받은 혐의의 전직 언론인 2명이 1심에서 각각 징역 4년과 3년을 선고받고 법정구속됐다.",
+     "재판부는 두 사람에게 8억 9000만 원과 2억 400만 원의 추징도 명령했다."
+    ],
+    "context": "",
+    "reason": "대장동 사건에서 기사 대가 금품 수수에 첫 실형 판단이 나왔어요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Society/article/all/20261213/135190602/1",
+    "image": null
+   }
+  ]
+ },
+ "sources": [
+  "경향신문",
+  "동아일보",
+  "CNBC",
+  "New York Times",
+  "BBC",
+  "BBC Sport",
+  "Al Jazeera"
+ ]
+}

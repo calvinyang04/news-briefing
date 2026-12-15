@@ -1,29 +1,29 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T12:36:00+09:00",
- "lead": "조희대 대법원장 탄핵심판이 시작되고 12·3 내란 사건 첫 확정판결이 나오면서 국내 정국이 크게 움직여요. 밖에선 내일 G20 트럼프·시진핑 회담을 앞두고 핵군축·희토류 갈등과 호르무즈 해협 긴장이 커지고 있어요.",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T22:25:00+09:00",
+ "lead": "마이애미 G20에서 미국의 무역합의와 우크라이나·이란 문제가 맞물린 가운데, 북한은 같은 날 김정은의 핵기지 방문을 공개했어요. 국내에선 조희대 대법원장 탄핵을 둘러싼 여야 여론전이 거세지고, 내년 공시가격이 5년 만에 가장 크게 올라요.",
  "top3": [
   {
-   "id": "a104",
+   "id": "a109",
    "rank": 1,
    "category": "politics",
-   "title": "조희대 대법원장, 이종석 전 헌재소장 등 대리인 선임",
+   "title": "국민의힘 거리 여론전, 조희대 탄핵·한준호 임명 비판",
    "summary": [
-    "10일 국회에서 조희대 대법원장 탄핵소추안이 통과된 지 나흘 만에 조 대법원장 측이 이종석 전 헌법재판소장 등 변호사 4명을 대리인단으로 선임했다.",
-    "헌재는 14일 오후 첫 재판관회의를 열어 심리 일정을 논의한다.",
-    "국민의힘은 서명운동과 장외집회로 여론전에 나섰다. 대학가 시국선언도 이어지는 가운데 청와대는 대학가 의견이 엇갈린다고 밝혔다."
+    "국민의힘은 15일 서초역·강남역 등에서 출퇴근길 여론전을 벌였다. 조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 임명을 비판했다.",
+    "장동혁 대표는 16일 아주대 시국선언 현장을 찾을 예정이다. 더불어민주당은 김민석 대표가 탄핵을 내란 청산의 최후 수단이라고 강조했고, 외신 설명회와 국민소통위원회 구성에 나섰다.",
+    "민주당은 대학가 시국선언과 지지율 하락 등 부정적 여론에 부딪혔다. 양당 모두 당내에서 우려와 이견이 나온다."
    ],
    "context": "",
-   "reason": "사법부 수장 탄핵심판이 오늘 본격 시작돼 정국을 좌우해요",
+   "reason": "대법원장 탄핵을 둘러싼 여야 대치가 거리로 번져 정국이 더 얼어붙어요",
    "source": "동아일보",
    "relatedSources": [
     "경향신문"
    ],
-   "link": "https://www.donga.com/news/Society/article/all/20261214/135194860/2",
+   "link": "https://www.donga.com/news/Politics/article/all/20261215/135206306/1",
    "image": {
     "kind": "article",
-    "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194861.2.jpg",
+    "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135201389.1.jpg",
     "outlet": "동아일보",
     "credit": "",
     "caption": "",
@@ -31,25 +31,25 @@
    }
   },
   {
-   "id": "a200",
+   "id": "a116",
    "rank": 2,
-   "category": "incidents",
-   "title": "이상민 전 장관, 대법원서 징역 9년 확정",
+   "category": "politics",
+   "title": "G20 개막일 김정은 핵무기기지 방문 공개",
    "summary": [
-    "대법원이 12·3 비상계엄 당시 언론사 단전·단수 지시를 전달한 혐의 등으로 기소된 이상민 전 행정안전부 장관에게 징역 9년을 확정했다.",
-    "12·3 내란 관련 주요 피고인 가운데 처음 나온 확정판결이다.",
-    "대법원은 이 전 장관이 내란 중요임무에 종사했다고 판단했다."
+    "북한은 G20 정상회의 개막일인 15일 김정은 국무위원장의 '중요 핵무기기지' 방문 사실을 공개했다.",
+    "김정식 노동당 제1부부장은 연말 전원회의에서 핵 태세를 강화할 결정적 추가 조치가 제안될 것이라고 주장했다. 한·미 핵협의그룹 등도 문제 삼았다.",
+    "북한이 국제사회에 비핵화 목표를 포기하라고 압박하는 수위를 높이고 있다는 분석이 나온다."
    ],
    "context": "",
-   "reason": "내란 사건 첫 확정판결이라 다른 피고인 재판의 기준이 돼요",
+   "reason": "연말 전원회의에서 핵 추가 조치를 예고해 한반도 긴장이 커질 수 있어요",
    "source": "동아일보",
    "relatedSources": [
     "경향신문"
    ],
-   "link": "https://www.donga.com/news/Society/article/all/20261214/135194976/1",
+   "link": "https://www.donga.com/news/Politics/article/all/20261215/135204972/1",
    "image": {
     "kind": "article",
-    "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194982.1.jpg",
+    "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135205074.1.jpg",
     "outlet": "동아일보",
     "credit": "",
     "caption": "",
@@ -57,28 +57,30 @@
    }
   },
   {
-   "id": "a85",
+   "id": "a9",
    "rank": 3,
-   "category": "politics",
-   "title": "G20 앞두고 미중 핵군축 견해차, 월요일 정상회담",
+   "category": "economy",
+   "title": "미국, G20서 베트남·인도와 예비 무역합의",
    "summary": [
-    "트럼프 미국 대통령이 월요일 마이애미 G20 정상회의에서 시진핑 중국 국가주석을 만나 중국의 핵전력 증강 억제를 요구할 계획이다.",
-    "하지만 중국이 오히려 속도를 내고 있다는 새 증거가 나왔다. 동아일보가 인용한 하버드대 분석은 고비사막에 비밀 플루토늄 시설이 있을 수 있다고 본다.",
-    "트럼프 대통령은 중국에 억류된 미국 학자 문제도 거론할 것으로 보인다."
+    "도널드 트럼프 미국 대통령이 마이애미 G20 정상회의에서 베트남, 인도와 예비 무역합의를 발표했다.",
+    "미국산 수출품 관세를 낮추고 농업·방위·항공우주 산업에 도움이 될 것이라고 했다.",
+    "인도와의 합의에는 약 5000억 달러어치 미국 상품 구매가 포함된 것으로 알려졌다. CNBC는 세부 내용이 부족하다고, 뉴욕타임스는 주요 무역장벽이 남아 있다고 전했다."
    ],
    "context": "",
-   "reason": "미중 정상회담 결과가 한국 안보와 수출 환경을 함께 흔들어요",
-   "source": "New York Times",
+   "reason": "한국 기업이 많이 진출한 베트남·인도의 대미 무역 조건이 바뀌어요",
+   "source": "BBC",
    "relatedSources": [
-    "동아일보"
+    "CNBC",
+    "New York Times",
+    "Al Jazeera"
    ],
-   "link": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
    "image": {
     "kind": "article",
-    "url": "https://static01.nyt.com/images/2026/12/10/science/00DC-G20-CHINA-NUKES/00DC-G20-CHINA-NUKES-mediumSquareAt3X.jpg",
-    "outlet": "뉴욕타임스",
-    "credit": "Mark Schiefelbein/Associated Press",
-    "caption": "Chinese military vehicles carrying intercontinental ballisti…",
+    "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+    "outlet": "BBC",
+    "credit": "",
+    "caption": "",
     "from": "rss"
    }
   }
@@ -86,48 +88,48 @@
  "categories": {
   "economy": [
    {
-    "id": "a41",
+    "id": "a49",
     "category": "economy",
-    "title": "반도체 수출 비중 첫 50% 돌파, 월 600억 달러",
+    "title": "내년 단독주택 공시가 2.83%·토지 3.64% 상승",
     "summary": [
-     "지난달 우리나라 전체 수출에서 반도체 비중이 처음으로 절반을 넘었다.",
-     "월간 반도체 수출액도 사상 처음 600억 달러를 넘어섰다.",
-     "11월 ICT 수출액은 778억9000만 달러로 종전 최고치인 9월(751억4000만 달러)을 웃돌았다. 글로벌 AI 투자가 이어진 영향이다."
+     "국토교통부는 2027년 1월 1일 기준 전국 단독주택 공시가격이 2.83%, 토지 공시지가가 3.64% 오른다고 15일 밝혔다.",
+     "서울은 단독주택과 토지 모두 5%를 넘었다. 전국과 서울 모두 5년 만에 가장 높은 상승률이며, 성동구는 9.4% 올랐다.",
+     "내년 4월 공개될 아파트 공시가는 단독주택보다 훨씬 더 오를 것으로 보인다."
     ],
     "context": "",
-    "reason": "수출 절반이 반도체라 호황과 쏠림 위험을 함께 봐야 해요",
-    "source": "동아일보",
+    "reason": "공시가격이 오르면 내년 보유세와 건강보험료 부담도 함께 늘어요",
+    "source": "경향신문",
     "relatedSources": [],
-    "link": "https://www.donga.com/news/Economy/article/all/20261214/135194686/1",
+    "link": "https://www.khan.co.kr/article/202612152116005/",
     "image": {
      "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194687.1.jpg",
-     "outlet": "동아일보",
+     "url": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg",
+     "outlet": "경향신문",
      "credit": "",
      "caption": "",
-     "from": "rss"
+     "from": "og:image"
     }
    },
    {
-    "id": "a22",
+    "id": "a31",
     "category": "economy",
-    "title": "이재명 대통령 “지금이 한국 주식 가장 싼 때”",
+    "title": "엔비디아 주가 3.1% 하락, 젠슨 황 복귀 이후 상승분 반납",
     "summary": [
-     "이재명 대통령이 미국 CNBC 인터뷰에서 지금이 한국 주식을 사기에 가장 싼 때일 수 있다고 말했다.",
-     "투자자에게 시장과 정책 당국, 한국 기업을 믿어 달라고 당부했다.",
-     "코리아 디스카운트 해소 노력도 언급하며 현재 주가가 분명히 너무 낮다고 밝혔다."
+     "엔비디아 주가가 3.1% 떨어진 123.62달러로 마감했다. 2025년 5월 이후 가장 낮은 종가다.",
+     "젠슨 황이 최고경영자(CEO)로 복귀한다고 발표한 뒤 올랐던 상승분이 모두 사라졌다.",
+     "황을 둘러싼 논란이 이어지는 가운데, BBC는 경쟁 반도체 업체가 점유율을 늘릴 수 있을지 짚었다. 뉴욕타임스는 백악관 참모 2명이 엔비디아를 안심시키는 데 도왔다고 보도했다."
     ],
-    "context": "코리아 디스카운트는 한국 기업이 비슷한 해외 기업보다 낮게 평가받는 현상을 뜻한다.",
-    "reason": "대통령이 직접 증시 부양 의지를 밝혀 투자자라면 눈여겨볼 만해요",
+    "context": "",
+    "reason": "엔비디아 흐름은 국내 반도체주와 개인 투자자 계좌에 바로 영향을 줘요",
     "source": "CNBC",
     "relatedSources": [
-     "동아일보",
-     "경향신문"
+     "BBC",
+     "New York Times"
     ],
-    "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+    "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
     "image": {
      "kind": "article",
-     "url": "https://image.cnbcfm.com/api/v1/image/108567997-1796886442574-JPS03669.jpg?v=1796973056&w=1920&h=1080",
+     "url": "https://image.cnbcfm.com/api/v1/image/108563750-1796333848085-108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796333878&w=1920&h=1080",
      "outlet": "CNBC",
      "credit": "",
      "caption": "",
@@ -137,20 +139,20 @@
    {
     "id": "a54",
     "category": "economy",
-    "title": "가계 연간 대출이자 90조 원 육박, 소비 위축 우려",
+    "title": "내년 성장률 한은 4.1%, 정부 3%대 후반 검토",
     "summary": [
-     "한국은행 통계상 가계의 연간 대출이자 부담액이 90조 원에 육박했다.",
-     "은행권 대출이자만 약 47조 원으로 5년 전의 2배에 가깝다.",
-     "대출 원금은 13% 늘었지만 금리가 뛰면서 이자 부담은 72% 급증했고, 소비 위축 우려가 나온다."
+     "한국은행은 내년 국내총생산(GDP) 성장률을 4.1%로 내다봤다. 재정이 집행되면 반도체 호황이 내수로 번질 것으로 본다.",
+     "정부는 3%대 후반을 검토하며 신중한 입장이다. 학계도 일자리와 가계소득 개선 효과는 제한적이라고 본다.",
+     "반도체 호황의 '낙수효과' 여부는 내년 2분기 말~3분기 초 소비 지표에서 갈릴 전망이다."
     ],
     "context": "",
-    "reason": "대출 있는 가정의 이자 부담이 커져 지갑이 더 닫힐 수 있어요",
+    "reason": "반도체 호황이 내 월급과 일자리로 이어질지 가늠할 수 있어요",
     "source": "경향신문",
     "relatedSources": [],
-    "link": "https://www.khan.co.kr/article/202612140600081/",
+    "link": "https://www.khan.co.kr/article/202612152027025/",
     "image": {
      "kind": "article",
-     "url": "https://img.khan.co.kr/news/2026/12/14/rcv.YNA.20260709.PYH2026070908250001300_P1.jpg",
+     "url": "https://img.khan.co.kr/news/2026/12/15/l_2026121601000496400044131.jpg",
      "outlet": "경향신문",
      "credit": "",
      "caption": "",
@@ -158,308 +160,121 @@
     }
    },
    {
-    "id": "a11",
+    "id": "a50",
     "category": "economy",
-    "title": "희토류 대란, 트럼프·시진핑 회담 변수로",
+    "title": "지난해 퇴직연금 적립금 사상 첫 500조원 돌파",
     "summary": [
-     "중국 밖 일부 희토류 가격이 중국 내부보다 100배 넘게 올랐다고 뉴욕타임스가 전했다.",
-     "공급이 막히면 엔비디아의 첨단 반도체 생산이 흔들릴 수 있다.",
-     "G20 정상회의에서 열리는 트럼프 미국 대통령과 시진핑 중국 국가주석의 만남에 관심이 쏠린다."
+     "지난해 퇴직연금 적립금이 처음으로 500조원을 넘어섰다.",
+     "증시 호황과 가입자가 직접 운용하는 확정기여(DC)형의 인기가 배경이다. 개인형 퇴직연금(IRP)은 32% 늘어 처음 100조원을 넘었다.",
+     "주택 구입 등을 위한 중도인출은 2조원으로 역대 최대였다."
     ],
     "context": "",
-    "reason": "희토류가 막히면 반도체 공급망 전체가 흔들려 한국에도 영향이 커요",
-    "source": "New York Times",
+    "reason": "직장인 노후 자금을 직접 굴리는 흐름이 커져 운용 전략을 점검할 때예요",
+    "source": "경향신문",
     "relatedSources": [],
-    "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+    "link": "https://www.khan.co.kr/article/202612152109015/",
     "image": {
      "kind": "article",
-     "url": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg",
-     "outlet": "뉴욕타임스",
-     "credit": "Doug Mills/The New York Times",
-     "caption": "President Trump and China’s leader, Xi Jinping, last month. …",
-     "from": "rss"
+     "url": "https://img.khan.co.kr/news/2026/12/15/l_2026121601000483800044591.jpg",
+     "outlet": "경향신문",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
     }
    },
    {
-    "id": "a116",
+    "id": "a13",
     "category": "economy",
-    "title": "일본 대기업 제조업 체감경기 35년 7개월 만에 최고",
+    "title": "오라클 호실적에 AI 주가 상승세 이어질까",
     "summary": [
-     "일본은행이 14일 발표한 12월 단칸 조사에서 대기업 제조업 경기판단지수(DI)가 플러스 27을 기록했다.",
-     "전 분기보다 3포인트 올라 7분기 연속 개선됐고, 시장 예상(+26)도 웃돌았다.",
-     "1991년 5월 이후 35년 7개월 만의 최고치로, 세계적인 AI 수요와 반도체 호조가 배경이다."
+     "미국 기업 오라클이 탄탄한 실적과 강한 매출 전망을 내놨다.",
+     "AI 투자가 전반적으로 둔화할 것이라는 우려가 누그러졌고 오라클 주가는 올랐다.",
+     "뉴욕타임스 딜북은 이 호재 하나로 AI 관련 주식의 상승세를 이어갈 수 있을지 물었다."
     ],
     "context": "",
-    "reason": "AI 붐이 이웃 일본 제조업까지 끌어올리고 있음을 보여줘요",
-    "source": "동아일보",
+    "reason": "AI 투자 둔화 우려가 줄어드는지에 따라 반도체 수출 전망도 달라져요",
+    "source": "New York Times",
     "relatedSources": [],
-    "link": "https://www.donga.com/news/Inter/article/all/20261214/135194901/1",
+    "link": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
     "image": {
      "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194902.1.jpg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
+     "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15db-orcl-qgcj/15db-orcl-qgcj-mediumSquareAt3X.jpg",
+     "outlet": "뉴욕타임스",
+     "credit": "Manami Yamada/Reuters",
+     "caption": "Shares in Oracle are rising after the artificial intelligenc…",
      "from": "rss"
     }
    }
   ],
   "politics": [
    {
-    "id": "a28",
+    "id": "a74",
     "category": "politics",
-    "title": "이란 “호르무즈서 유조선 5척 기뢰 피격” 미국은 부인",
+    "title": "가디 아이젠코트, 네타냐후 몰아내고 이스라엘 총리 취임",
     "summary": [
-     "이란 혁명수비대 해군이 호르무즈 해협에서 유조선 5척이 기뢰에 부딪혀 불이 났다고 주장했다.",
-     "해협에서는 미군이 유조선을 호위하고 있는데, 미국은 이란의 주장을 반박했다.",
-     "세계 석유 교역에 중요한 이 해로를 둘러싼 긴장이 더 커졌다."
+     "군 참모총장을 지낸 가디 아이젠코트가 베냐민 네타냐후 총리를 밀어내고 이스라엘 총리가 됐다. 선거 결과가 기대에 못 미친 뒤 여러 장애물을 넘었다.",
+     "새 정부는 10·7 공격 조사에 곧바로 착수했다. 조사는 네타냐후의 사전 대응도 들여다본다. 분석가들은 아이젠코트가 이란과의 외교에도 열려 있다고 본다.",
+     "네타냐후는 취약한 새 연립정부에 맞서 지지층을 결집하고 있다. 알자지라는 가자지구 현장은 크게 달라지지 않았다고 전했다."
     ],
     "context": "",
-    "reason": "원유 수송로 긴장은 기름값과 물가로 곧바로 이어질 수 있어요",
-    "source": "CNBC",
-    "relatedSources": [],
-    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    "image": {
-     "kind": "article",
-     "url": "https://image.cnbcfm.com/api/v1/image/108438225-17925170852026-10-20t163544z_1490129806_rc2p1oalm2ym_rtrmadp_0_syria-saudi-aramco.jpeg?v=1792517248&w=1920&h=1080",
-     "outlet": "CNBC",
-     "credit": "",
-     "caption": "",
-     "from": "og:image"
-    }
-   },
-   {
-    "id": "a125",
-    "category": "politics",
-    "title": "트럼프 “이재명 대통령 만날 것”, 한미 회담 관심",
-    "summary": [
-     "트럼프 미국 대통령이 G20 정상회의를 앞두고 이재명 대통령을 만날 것이라며 매우 좋은 관계라고 말했다.",
-     "네 번째 한미 정상회담이 성사될지 관심이 쏠리지만, 정식 양자회담인지는 분명하지 않다.",
-     "이 대통령은 CNBC 인터뷰에서 북한과의 핵 협상을 지지하고 비핵화 목표를 재확인했다."
-    ],
-    "context": "",
-    "reason": "G20에서 한미 정상이 만나면 통상·북핵 현안이 다시 움직여요",
-    "source": "동아일보",
-    "relatedSources": [
-     "CNBC"
-    ],
-    "link": "https://www.donga.com/news/Inter/article/all/20261214/135193198/1",
-    "image": {
-     "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135193199.1.jpg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a107",
-    "category": "politics",
-    "title": "청와대 “부동산감독원 조속 설치, 부정청약 엄단”",
-    "summary": [
-     "청와대는 14일 부동산 불법행위를 전담할 부동산감독원을 조속히 설치하겠다고 밝혔다.",
-     "형사처벌, 세금 추징, 과징금 등 가능한 수단을 모두 동원하겠다는 방침이다.",
-     "최근 확인된 부정 청약 의심 사례 354건 등도 신속히 수사한다."
-    ],
-    "context": "",
-    "reason": "집값과 청약 제도에 직결되는 새 감독기구라 실수요자도 알아둘 만해요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Politics/article/all/20261214/135194563/2",
-    "image": {
-     "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194534.3.jpg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a108",
-    "category": "politics",
-    "title": "한미 국방장관 15일 회담, 전작권 전환 논의",
-    "summary": [
-     "강신철 국방부 장관이 14일부터 18일까지 미국을 방문한다.",
-     "15일 워싱턴에서 피트 헤그세스 미국 국방장관과 취임 후 두 번째 회담을 갖는다.",
-     "내년 초 열릴 제58차 한미안보협의회의(SCM)의 핵심 현안인 전시작전통제권 전환이 집중 논의될 전망이다."
-    ],
-    "context": "",
-    "reason": "전작권 전환은 한국 안보 체계의 큰 틀을 바꾸는 문제예요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Inter/article/all/20261214/135194412/1",
-    "image": {
-     "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194413.1.jpg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a71",
-    "category": "politics",
-    "title": "이스라엘 아이젠코트 신임 총리 업무 시작, 시위 격화",
-    "summary": [
-     "가디 아이젠코트 이스라엘 신임 총리가 업무를 시작하며 나라의 분열을 치유하겠다고 다짐했다.",
-     "첫 주말에 수천 명이 새 정부에 반대하는 시위를 벌였다. 벤야민 네타냐후 전 총리가 지지자들에게 시위를 촉구했고, 텔아비브에서는 경찰과 충돌도 있었다.",
-     "새 정부를 지지하는 수천 명의 집회도 열렸다."
-    ],
-    "context": "",
-    "reason": "네타냐후 이후 이스라엘 정국이 중동 정세의 새 변수가 돼요",
+    "reason": "네타냐후 시대가 끝나 중동 전쟁과 이란 협상 판도가 달라질 수 있어요",
     "source": "New York Times",
     "relatedSources": [
-     "동아일보"
+     "Al Jazeera"
     ],
-    "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+    "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
     "image": {
      "kind": "article",
-     "url": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg",
+     "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg",
      "outlet": "뉴욕타임스",
-     "credit": "Maya Levin/Associated Press",
-     "caption": "The Israeli police using a water cannon on Saturday as prote…",
+     "credit": "Oded Balilty/Associated Press",
+     "caption": "A campaign advertisement featuring Gadi Eisenkot and Benjami…",
      "from": "rss"
     }
-   }
-  ],
-  "sports": [
+   },
    {
-    "id": "a174",
-    "category": "sports",
-    "title": "서승재-김원호, 월드투어 파이널스 남자복식 2연패",
+    "id": "a61",
+    "category": "politics",
+    "title": "트럼프 “종전엔 양쪽 모두 필요”…G20서 푸틴 비판 일축",
     "summary": [
-     "서승재-김원호 조가 13일 항저우 BWF 월드투어 파이널스 남자복식 결승에서 중국의 천보양-류이 조를 2-0(21-17, 21-8)으로 꺾었다.",
-     "이 대회 2연패를 달성했다.",
-     "서승재는 한국 남자 배드민턴 선수 가운데 처음으로 이 대회에서 세 번째 우승을 차지했다."
+     "마이애미 G20 정상회의에서 블라디미르 푸틴 러시아 대통령이 화상으로 연설했다. 트럼프 대통령은 푸틴을 비판한 유럽 정상들에 선을 그었다.",
+     "트럼프는 우크라이나 전쟁을 끝내려면 양쪽 모두 나서야 한다는 취지로 말했다.",
+     "볼로디미르 젤렌스키 우크라이나 대통령은 푸틴에 맞선 유럽에 감사를 표하고 미국에 대러 압박 강화를 촉구했다. 뉴욕타임스는 서방 동맹 내 분열이 이례적으로 뚜렷하게 드러났다고 평가했다."
     ],
     "context": "",
-    "reason": "한국 배드민턴이 시즌 왕중왕전에서 새 기록을 세웠어요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Sports/article/all/20261214/135192501/2",
+    "reason": "미국과 유럽의 균열이 드러나 우크라이나 종전 협상 향방이 흔들려요",
+    "source": "BBC",
+    "relatedSources": [
+     "CNBC",
+     "New York Times"
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
     "image": {
      "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135192500.3.jpg",
-     "outlet": "동아일보",
+     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
+     "outlet": "BBC",
      "credit": "",
      "caption": "",
      "from": "rss"
     }
    },
    {
-    "id": "a173",
-    "category": "sports",
-    "title": "서울 이랜드, 승강 PO서 광주에 역전패해 승격 무산",
+    "id": "a219",
+    "category": "politics",
+    "title": "조희대 탄핵심판 29일 첫 준비기일…심리 길어질 듯",
     "summary": [
-     "K리그2 서울 이랜드가 승강 플레이오프 2차전에서 K리그1 최하위 광주에 1-2로 역전패했다.",
-     "1·2차전 합계 2-3으로 창단 첫 K리그1 승격이 무산됐다.",
-     "결승 골은 반년 전까지 이랜드 소속이던 광주 공격수 아이데일이 넣었다."
+     "조희대 대법원장 탄핵심판의 첫 변론준비기일이 29일 헌법재판소에서 열린다.",
+     "탄핵 사유 상당수가 별도 형사재판을 거치지 않아 헌재가 직접 증거조사를 해야 한다. 이 때문에 심리가 길어질 전망이다.",
+     "12·3 내란 당시 조 대법원장의 행적이 주요 쟁점으로 거론된다. 범여권 5당은 10명으로 꾸려진 국회 탄핵소추단을 발표했다."
     ],
     "context": "",
-    "reason": "K리그 시즌 마지막 승강 결과가 확정됐어요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Sports/article/all/20261214/135192498/2",
-    "image": {
-     "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135191376.4.jpeg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a165",
-    "category": "sports",
-    "title": "뮌헨, 호펜하임에 1-3 패배…개막 무패 마감",
-    "summary": [
-     "김민재가 벤치를 지킨 가운데 바이에른 뮌헨이 호펜하임 원정에서 1-3으로 졌다.",
-     "분데스리가 개막 이후 이어온 뮌헨의 무패 행진이 13라운드에서 깨졌다.",
-     "순위는 4위로 내려앉았다."
-    ],
-    "context": "",
-    "reason": "김민재의 벤치 대기와 뮌헨의 첫 패배가 겹쳐 입지가 주목돼요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Sports/article/all/20261214/135194228/1",
-    "image": {
-     "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194229.1.jpg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a167",
-    "category": "sports",
-    "title": "이강인 골대 불운, 아틀레티코 발렌시아와 2-2",
-    "summary": [
-     "이강인이 뛰는 아틀레티코 마드리드가 홈에서 발렌시아와 2-2로 비겼다.",
-     "이강인은 골대에 맞는 불운을 겪었다.",
-     "아틀레티코는 리그 3경기 연속 무승(1무2패)에 빠졌다."
-    ],
-    "context": "",
-    "reason": "이강인이 골 문턱까지 갔지만 팀은 부진이 길어지고 있어요",
-    "source": "동아일보",
-    "relatedSources": [],
-    "link": "https://www.donga.com/news/Sports/article/all/20261214/135193266/1",
-    "image": {
-     "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135193267.1.jpg",
-     "outlet": "동아일보",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a147",
-    "category": "sports",
-    "title": "맨유, 꼴찌 팰리스에 져 강등권 탈출 실패",
-    "summary": [
-     "잉글랜드 프리미어리그 맨체스터 유나이티드가 최하위 크리스털 팰리스에 졌다. 팰리스의 장필리프 마테타가 두 골을 넣었다.",
-     "맨유는 계속 강등권에 머물렀다.",
-     "BBC는 수비 실수와 놓친 기회 탓에 맨유가 크리스마스에 꼴찌가 될 가능성이 실제로 있다고 분석했다."
-    ],
-    "context": "",
-    "reason": "명문 맨유가 크리스마스 꼴찌까지 걱정하는 이례적 상황이에요",
-    "source": "BBC Sport",
-    "relatedSources": [],
-    "link": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o",
-    "image": {
-     "kind": "article",
-     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/98ce/live/5016d960-f738-11f1-a11e-7d1d67700488.jpg",
-     "outlet": "BBC 스포츠",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   }
-  ],
-  "incidents": [
-   {
-    "id": "a218",
-    "category": "incidents",
-    "title": "강원 산간 대설특보, 이틀간 30㎝ 안팎 폭설",
-    "summary": [
-     "강원 산간에 대설특보가 내린 가운데 13일부터 14일 오전 10시까지 향로봉에 32.8㎝, 설악산에 31.5㎝의 눈이 쌓였다.",
-     "폭설은 15일까지 이어진다.",
-     "기상청은 산지에 시간당 1~3㎝의 습하고 무거운 눈이 내리고 전국 대부분에 강한 바람이 불 것으로 예보했다."
-    ],
-    "context": "",
-    "reason": "내일까지 눈과 강풍이 이어져 출퇴근·운전에 조심해야 해요",
+    "reason": "사법부 수장 공백이 길어질 수 있어 재판 일정 전반에 영향을 줘요",
     "source": "경향신문",
     "relatedSources": [],
-    "link": "https://www.khan.co.kr/article/202612141046001/",
+    "link": "https://www.khan.co.kr/article/202612152058015/",
     "image": {
      "kind": "article",
-     "url": "https://img.khan.co.kr/news/2026/12/14/news-p.v1.20261214.0e288d4deb3343d0aa42fc27b863a0df_P1.jpg",
+     "url": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg",
      "outlet": "경향신문",
      "credit": "",
      "caption": "",
@@ -467,25 +282,24 @@
     }
    },
    {
-    "id": "a61",
-    "category": "incidents",
-    "title": "세르비아 폭발물 공장 사고 사망 14명, 이재민 수천 명",
+    "id": "a62",
+    "category": "politics",
+    "title": "트럼프·시진핑, 올해 네 번째 회담 앞두고 걸림돌 산적",
     "summary": [
-     "세르비아 바리치의 폭발물 공장 폭발 사고 사망자가 14명으로 늘었다.",
-     "부상자는 1700명이 넘고, 수천 명은 아직 집으로 돌아가지 못하고 있다.",
-     "원인은 아직 불분명하며 당국은 추측을 삼가 달라고 했다. 뉴욕타임스는 다른 산업 현장의 폭발·화재와 비슷한 양상이라고 짚었다."
+     "도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 올해 네 번째이자 마지막 회담을 앞두고 있다.",
+     "두 나라 관계에는 여러 걸림돌이 놓여 있다.",
+     "알자지라는 정례 회담이 무역전쟁을 막아 왔지만, 근본적인 갈등은 해결에 가까워지지 않았다는 분석가들의 평가를 전했다."
     ],
     "context": "",
-    "reason": "부상자 1700명이 넘는 대형 산업재해로 피해가 계속 커지고 있어요",
+    "reason": "미·중 관계는 한국 수출과 공급망에 가장 큰 변수예요",
     "source": "BBC",
     "relatedSources": [
-     "New York Times",
      "Al Jazeera"
     ],
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
     "image": {
      "kind": "article",
-     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a04/live/175b13d0-f782-11f1-b6e8-b9b4b5e3123d.jpg",
      "outlet": "BBC",
      "credit": "",
      "caption": "",
@@ -493,44 +307,47 @@
     }
    },
    {
-    "id": "a59",
-    "category": "incidents",
-    "title": "중국 북서부 간쑤성 규모 5.8 지진, 39명 사망",
+    "id": "a132",
+    "category": "politics",
+    "title": "이란, 미국 해상 봉쇄 돌파 명령…트럼프는 종전 의지",
     "summary": [
-     "중국 북서부 간쑤성에서 규모 5.8 지진이 발생해 39명이 숨졌다고 관영 매체가 전했다.",
-     "수십 명이 더 다쳤다."
+     "트럼프 미국 대통령은 G20에서 이란과의 전쟁을 끝내고 싶다는 뜻을 밝혔다.",
+     "이란은 강경 메시지로 맞섰다. 이란 최고국가안보회의 사무총장은 군 총참모부가 각 군에 미국의 해상 봉쇄를 돌파하라는 첫 명령을 내렸다고 말했다.",
+     "그는 후속 조처가 이어질 것이라고 덧붙였다."
     ],
     "context": "",
-    "reason": "이웃 중국에서 큰 인명 피해가 난 지진이라 추가 소식을 지켜봐야 해요",
-    "source": "BBC",
-    "relatedSources": [],
-    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
-    "image": {
-     "kind": "article",
-     "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-     "outlet": "BBC",
-     "credit": "",
-     "caption": "",
-     "from": "rss"
-    }
-   },
-   {
-    "id": "a208",
-    "category": "incidents",
-    "title": "제주공항서 군용기 몰래 찍은 중국인 모자 수사",
-    "summary": [
-     "무비자로 제주에 입국한 중국인 50대 여성과 10대 아들이 지난달 6일 제주공항에서 군용기와 민간 항공기 사진 100여 장을 무단 촬영했다.",
-     "시민 신고로 긴급체포된 이들을 경찰이 입건했다.",
-     "경찰은 대공 혐의점을 수사하고 있다."
-    ],
-    "context": "",
-    "reason": "군사시설 무단 촬영이 무비자 입국 관리 논란으로 번질 수 있어요",
+    "reason": "해상 충돌이 커지면 유가와 기름값이 다시 오를 수 있어요",
     "source": "동아일보",
     "relatedSources": [],
-    "link": "https://www.donga.com/news/Society/article/all/20261214/135194728/2",
+    "link": "https://www.donga.com/news/Inter/article/all/20261215/135203456/1",
     "image": {
      "kind": "article",
-     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135194723.3.jpg",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135203457.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   }
+  ],
+  "sports": [
+   {
+    "id": "a180",
+    "category": "sports",
+    "title": "배드민턴 내년부터 3게임 15점제, 한국 대표팀 대비",
+    "summary": [
+     "세계배드민턴연맹이 내년부터 한 게임 승리 점수를 21점에서 15점으로 줄이는 '3게임 15점제'를 도입한다.",
+     "안세영, 김원호-서승재 조 등이 활약해온 한국 대표팀은 귀국 직후부터 대비책 마련에 속도를 내고 있다.",
+     "관련 AI 분석 기사는 15점제가 안세영에게 불리할 확률이 높지만, 올해 패배가 2번뿐이라 영향은 제한적일 수 있다고 전한다."
+    ],
+    "context": "",
+    "reason": "경기 규칙이 크게 바뀌어 안세영 등 한국 선수 성적에 영향을 줘요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Sports/article/all/20261215/135200675/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135200676.1.jpg",
      "outlet": "동아일보",
      "credit": "",
      "caption": "",
@@ -538,37 +355,235 @@
     }
    },
    {
-    "id": "a92",
-    "category": "incidents",
-    "title": "인도 탄광 폭발로 광부 40명 갇힌 듯",
+    "id": "a178",
+    "category": "sports",
+    "title": "LIV골프 파산절차서 선수 13명 1억7840만 달러 청구",
     "summary": [
-     "인도 서벵골주의 탄광에서 일요일 저녁 폭발이 일어나 광부 약 40명이 갇힌 것으로 우려된다.",
-     "구조 작업이 진행 중이다.",
-     "현지 언론은 2명이 숨졌다고 보도했다."
+     "미국 뉴저지 연방파산법원의 LIV골프 파산 절차에서 안병훈, 더스틴 존슨 등 전현직 선수 13명이 미지급금 총 1억7840만 달러(약 2365억 원)를 청구한 사실이 공개됐다.",
+     "안병훈은 약 260억 원을 받지 못했다고 한다.",
+     "BBC에 따르면 선수와 업체 전체 청구액은 약 3억4500만 달러 규모다."
     ],
     "context": "",
-    "reason": "40명이 갇혀 구조 결과에 따라 피해가 크게 늘 수 있어요",
-    "source": "Al Jazeera",
+    "reason": "한국 선수 안병훈이 약 260억 원을 못 받아 남자 골프 판도도 흔들려요",
+    "source": "동아일보",
+    "relatedSources": [
+     "BBC Sport"
+    ],
+    "link": "https://www.donga.com/news/Sports/article/all/20261215/135202121/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135202318.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a177",
+    "category": "sports",
+    "title": "맨유 EPL 19위, 90년 만의 꼴찌 크리스마스 위기",
+    "summary": [
+     "맨체스터 유나이티드가 프리미어리그 15경기에서 2승 5무 8패(승점 11)로 20개 팀 중 19위에 머물러 있다. 90년 만에 꼴찌로 크리스마스를 맞을 위기다.",
+     "최하위 크리스털 팰리스 원정에서 1-2로 져 승점이 같아졌고, 골득실 덕에 간신히 꼴찌를 면했다.",
+     "BBC에 따르면 잉글랜드 축구 스타 출신 웨인 루니는 브루노 페르난데스 등 일부 선수가 더는 팀에 있어선 안 된다고 지적했다."
+    ],
+    "context": "",
+    "reason": "명문 맨유가 강등 확률 39%까지 몰려 EPL 최대 화제가 됐어요",
+    "source": "동아일보",
+    "relatedSources": [
+     "BBC Sport"
+    ],
+    "link": "https://www.donga.com/news/Sports/article/all/20261215/135202555/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135202853.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a169",
+    "category": "sports",
+    "title": "고양 소노, EASL 4연승으로 플레이오프 조기 진출",
+    "summary": [
+     "프로농구 고양 소노가 15일 홈에서 대만 TSG 고스트호크스를 82-73으로 꺾었다.",
+     "EASL 조별리그 4연승을 달리며 최소 조 2위를 확보해 플레이오프에 조기 진출했다.",
+     "각 조 1위 중 성적 상위 두 팀만 4강에 직행하기 때문에, 소노는 남은 두 경기 승리까지 노린다."
+    ],
+    "context": "",
+    "reason": "한국 프로농구 팀이 아시아 무대에서 4강 직행을 노리고 있어요",
+    "source": "동아일보",
     "relatedSources": [],
-    "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+    "link": "https://www.donga.com/news/Sports/article/all/20261215/135207641/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135207642.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a163",
+    "category": "sports",
+    "title": "스펙트럼 스포츠넷 폐쇄 예고, 레이커스 중계 불투명",
+    "summary": [
+     "지역 스포츠 채널 스펙트럼 스포츠넷이 이번 시즌 뒤 문을 닫겠다고 NBA 레이커스에 통보했다. 이 채널은 2031-32시즌까지 레이커스 경기를 중계하기로 계약돼 있었다.",
+     "CNBC가 공개한 이메일에서 차터 커뮤니케이션스는 이르면 12월 31일부터 구단에 내는 연간 중계권료를 중단할 계획이라고 밝혔다.",
+     "이에 따라 레이커스의 중계 전망이 불투명해졌다."
+    ],
+    "context": "",
+    "reason": "인기 구단 중계 계약까지 깨질 만큼 스포츠 방송 시장이 흔들려요",
+    "source": "ESPN",
+    "relatedSources": [
+     "CNBC"
+    ],
+    "link": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
+    "image": {
+     "kind": "article",
+     "url": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760136_1296x729_16%2D9.jpg",
+     "outlet": "ESPN",
+     "credit": "",
+     "caption": "",
+     "from": "og:image"
+    }
+   }
+  ],
+  "incidents": [
+   {
+    "id": "a107",
+    "category": "incidents",
+    "title": "인도 탄광 폭발 36시간째, 광부 50명 이상 갇혀",
+    "summary": [
+     "인도 서벵골주의 한 탄광에서 폭발이 일어난 지 약 36시간이 지났지만 광부 최소 50명이 지하에 갇혀 있다.",
+     "구조대가 잔해와 유독가스 속에서 작업 중이다. 뉴욕타임스는 일산화탄소 농도 때문에 아직 광부들에게 닿지 못했다고 전했다.",
+     "BBC는 가족들이 희망과 고통 속에 기다리는 모습을 전했다."
+    ],
+    "context": "",
+    "reason": "50명 넘는 생명이 걸린 구조 작업이 유독가스에 막혀 있어요",
+    "source": "Al Jazeera",
+    "relatedSources": [
+     "BBC",
+     "New York Times"
+    ],
+    "link": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
     "image": {
      "kind": "illustration",
-     "url": "images/2026-12-14/a92.svg",
+     "url": "images/2026-12-15/a107.svg",
      "outlet": "",
      "credit": "",
      "caption": "",
      "from": "ai"
     }
+   },
+   {
+    "id": "a208",
+    "category": "incidents",
+    "title": "서산 스쿨존서 통근버스에 초등 1학년 숨져",
+    "summary": [
+     "15일 오후 5시 46분께 충남 서산시 성연면 스쿨존 횡단보도에서 45인승 통근버스가 초등학교 1학년생을 들이받았다.",
+     "학생은 심정지 상태로 병원에 옮겨졌으나 숨졌다.",
+     "60대 버스 기사는 학생을 미처 보지 못했다고 진술했다."
+    ],
+    "context": "",
+    "reason": "어린이보호구역 안전이 또 뚫려 대형차 사각지대 대책이 필요해요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/Society/article/all/20261215/135207156/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159623.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a216",
+    "category": "incidents",
+    "title": "올해 가상자산 해킹 피해 90억 달러, 역대 최대",
+    "summary": [
+     "블록체인 분석업체 TRM랩스는 올해 1월부터 12월 7일까지 가상자산 해킹 피해액이 90억 달러(약 12조 원)에 가까워 역대 최대라고 밝혔다.",
+     "지난해 한 해보다 210% 많은 규모다.",
+     "피해액의 약 83%는 북한 해커의 소행으로 추정된다."
+    ],
+    "context": "",
+    "reason": "피해 대부분이 북한 소행으로 추정돼 코인 투자자 보안 점검이 필요해요",
+    "source": "동아일보",
+    "relatedSources": [],
+    "link": "https://www.donga.com/news/It/article/all/20261215/135205230/2",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135205254.3.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a77",
+    "category": "incidents",
+    "title": "중국 북서부 간쑤성 규모 5.4 지진, 62명 이상 사망",
+    "summary": [
+     "중국 북서부 외딴 지역인 간쑤성에서 규모 5.4 지진이 발생해 최소 62명이 숨졌다.",
+     "수천 채의 주택이 피해를 입었다.",
+     "구조대는 얼어붙은 날씨 속에서 어려움을 겪고 있다."
+    ],
+    "context": "",
+    "reason": "이웃 중국에서 큰 인명 피해가 났고 혹한 속 구조가 이어지고 있어요",
+    "source": "New York Times",
+    "relatedSources": [],
+    "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+    "image": {
+     "kind": "article",
+     "url": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
+     "outlet": "뉴욕타임스",
+     "credit": "Gansu Fire and Rescue Corps/Xinhua, via Associated Press",
+     "caption": "Rescuers preparing for operations after an earthquake in Bai…",
+     "from": "rss"
+    }
+   },
+   {
+    "id": "a110",
+    "category": "incidents",
+    "title": "한동훈 의원, 경산 집회서 던진 물체에 얼굴 맞아",
+    "summary": [
+     "무소속 한동훈 의원이 15일 경북 경산 영남대역 인근의 조희대 대법원장 탄핵 규탄 집회에 참석했다가 시민이 던진 물체에 얼굴을 맞았다.",
+     "한 의원은 잠시 비틀거렸지만 큰 부상 없이 일어났다.",
+     "경찰은 물건을 휘두른 70대 여성을 붙잡아 폭행 혐의로 조사하고 있다."
+    ],
+    "context": "",
+    "reason": "탄핵 정국 갈등이 정치인 폭행으로 번져 집회 안전 우려가 커져요",
+    "source": "동아일보",
+    "relatedSources": [
+     "경향신문"
+    ],
+    "link": "https://www.donga.com/news/Politics/article/all/20261215/135206904/1",
+    "image": {
+     "kind": "article",
+     "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135206915.1.jpg",
+     "outlet": "동아일보",
+     "credit": "",
+     "caption": "",
+     "from": "rss"
+    }
    }
   ]
  },
  "sources": [
-  "동아일보",
-  "경향신문",
   "BBC",
   "BBC Sport",
   "New York Times",
   "CNBC",
-  "Al Jazeera"
+  "Al Jazeera",
+  "ESPN",
+  "동아일보",
+  "경향신문"
  ]
 }
